@@ -9,7 +9,7 @@ You have in general two ways of implementing an iOSLibSKView:
   
 Of course, you will get the best performance on iOS level with the first way, but in most cases the latter one should be sufficient and easier to use.  
   
-Once you have a SKView, you can attach a Scene to it and get you game running.  
+Once you have a SKView, you can attach a Scene to it and get your game running.  
 
 ## Constructor
 **Constructor** (aFrame as NSRect): Creates a new iOSLibSKView  
