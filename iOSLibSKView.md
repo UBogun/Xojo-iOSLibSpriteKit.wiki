@@ -4,8 +4,8 @@
 
 This is an implementation of SKView, the iOS native class for displaying SpriteKit content.  
 You have in general two ways of implementing an iOSLibSKView:  
-* You can create on programmatically and attach it to a view or as a subview to another view or
-* You can use the iOSLibSKViewer custom control which creates a subclass of it, iOSLibSKViewforView, for you and sets up events and and an interface that is used for transmitting the iOSLibSKScene events directly to the control.  
+* You can create one programmatically and attach it to a view or as a subview to another view or
+* You can use the iOSLibSKViewer custom control which creates a subclass of it, iOSLibSKViewforView, sets up events and an interface that is used for transmitting the iOSLibSKScene events directly to the control.  
   
 Of course, you will get the best performance on iOS level with the first way, but in most cases the latter one should be sufficient and easier to use.  
   
