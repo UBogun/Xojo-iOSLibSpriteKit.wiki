@@ -53,3 +53,6 @@ Once you have a SKView, you can attach a Scene to it and get your game running.
   
 ##Shared Methods  
 **SpriteKitEnabled**() As Boolean: This does not only return if SpriteKit framework is loaded, it also loads it. So expect it to always return true. This method is used by SpriteKit classes to make sure they do not declare into a non-loaded framework. 
+  
+##Events
+All of the events of an iOSLibView.
