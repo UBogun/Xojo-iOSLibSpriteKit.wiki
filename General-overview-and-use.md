@@ -1,5 +1,5 @@
 ###SpriteKit
-SpriteKit is an easy-to-use API for handling complicated OpenGL ES calls – that's the technical side –, or simpler: SpriteKit as a free and powerful game engine created by Apple that makes communicating with an OpenGL ES view extremely easy. Within one or two hours, you can have the core of a game running.  
+SpriteKit is an easy-to-use API for handling complicated OpenGL ES calls – that's the technical side –, or simpler: SpriteKit is a free and powerful game engine created by Apple that makes communicating with an OpenGL ES view extremely easy. Within one or two hours, you can have the core of a game running. And iOSLibSpriteKit is its Xojo implementation via declares as an iOSLib extension.  
   
 The drawback of SpriteKit is that it restricts you to iOS and, when Xojo 64Bit desktop arrives, OS X. If you plan to publish your game on other platforms too, you should probably look for other real xplatform game engines. If you want to create a high-performance full 3D graphics state-of-the-art-game, you will maybe want to wait for a Xojo Metal framework extension. In most of the other cases, SpriteKit will be an excellent choice. It is extremely easy to use, renders and calculates on the GPU and tries to attain a FPS rate identical to your devices screen refresh rate. And despite of the name some kind of 3D graphics are possible too.  
   
