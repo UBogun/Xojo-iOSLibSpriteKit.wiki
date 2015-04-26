@@ -5,7 +5,13 @@ Currently iOSLib is included here (that's why the name is so long), but I plan t
 
 # Contents
 ## General overview and use
-## Classes
+## Classes  
+  
+## Disclaimer
+This software is delivered AS IS. You are free to use it in your project, modify it according to your needs and you are very welcome to share your contributions too.
+I can not guarantee for data loss, computer problems and all that stuff that may arise from using the classes and methods, but I do guarantee that I use them myself
+in my projects and have not experienced such. Therefore the usual legal warning: Use at your own risk!
+  
 ## Copyright & License
 Written 2015 by Ulrich Bogun, xojoblog.me. This is a private project not connected to my job as german Xojo evangelist.
 This all is only possible because of the tremendous help of some extraordinary gurus sharing their wisdom on forum.xojo.com and, of course, the guys behind MacOSLib – without looking into it iOS declares would still be foreign to me.
@@ -17,3 +23,5 @@ The amount is completely up to you and every sum will be appreciated regardless 
 If you cannot afford a few bucks or don't want to: Hey, that's still ok!
 Maybe you like to send me a line abot their use or add a "Uses iOSLib …" line to your splashscreen.
 And if not you’re still not a bad guy. Enjoy, share, contribute.
+##License fee
+In the case of iOSLibSpriteKit, anyway, I have a minimum fee: If you use iOSLibSpriteKit in your game and it makes it to the App store, please send me one license of it.
