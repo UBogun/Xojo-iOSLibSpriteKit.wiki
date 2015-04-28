@@ -46,4 +46,12 @@ You will most likely want to address a SKNode by its name property. Please refer
   
 **ZRotation** As Double: The counterclockwise rotation in radians around the node's center.  
   
-
+##Methods
+**ActionForKey** (Key As CFStringRef) As iOSLibSKAction: If an action by the name of key was sent to this node with a _RunActionWithKey_ method call, you can retrieve it here.  
+  
+**AddChild** (Child As IosLibSKNode): Adds a child node to the node.  
+  
+**ChildNode** (Name As CFStringRef) As iOSLibSKNode: If the node has a child with _Name_ attached to it, ou can find it here. Returns the last added node if more than one with _Name_ are registered.  
+  
+**ChildNodes** (Name As CFStringRef) As iOSLibArray Of iOSLibSKNode: The same as above, but returns an array.  
+  
