@@ -63,4 +63,33 @@ You will most likely want to address a SKNode by its name property. Please refer
   
 **InParentHierarchy** (anotherNode as iOSLibSKNode) As Boolean: True if the node is in the children hierarchy of anotherNode.  
   
+**InsertChild** (Child As iOSLibSKNode, Index As Integer): Inserts a Child in position Index of the node's child hierarchy.  
+  
+**IntersectsNode** (Node As iOSLibSKNode) As Boolean: Returns True if Node intersects the current node.  
+  
+**NodeAtPoint** (Point As NSPoint) As iOSLibSKNode: Returns the deepest descendant that intersects a Point.  
+  
+**NodesAtPoint** (Point As NSPoint) As iOSLibArray of iOSLibSKNode: Returns an array of all the nodes that intersect a Point.  
+  
+**RemoveActionForKey** (Key As CFStringRef): Removes the named action from the node if one exists.  
+  
+**RemoveAllActions**(): Removes all actions from the node.  
+  
+**RemoveAllChildren**(): Removes all the children the node carries.  
+  
+**RemoveChildrenInArray** (Array As iOSLibArray Of iOSLibSKNode): Removes all the children in the array from the node.  
+  
+**RemoveFromParent**(): Removes the node from its parent's child hierarchy.  
+  
+**RunAction** (Action As iOSLibSKAction): Runs an action on the node.  
+  
+**RunActionWithCompletionBlock** (Action As iOSLibSKAction, Block as iOSBlock): Runs an action on the node, calling Block after it finished.  
+  
+**RunActionWithEvent** (Action As iOSLibSKAction): Runs an action on the node, firing ActionFinished Event on completion.  
+  
+**RunActionWithKey** (Action As iOSLibSKAction, Key as CFStringREf): Runs an action on the node and saves it on it for further references under the name Key.  
+  
+**SetScale** (Factor As Double): Resizes the node, a shortcut for _XScale_ and _YScale_.  
+  
 
+  
