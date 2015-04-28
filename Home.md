@@ -4,7 +4,8 @@ iOSLibSpriteKit is an extension for iOSLib, the Xojo declare library for extende
 Currently iOSLib is included here (that's why the name is so long), but I plan to remove it and offer only the extension here. Which, on the other hand, means you have to install iOSLib too if you want to use iOSLibSpriteKit bit you can use iOSLib without the SpriteKit extension. To use, just copy both project folders into your project.
 
 # Contents
-## [General overview and use](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/General-overview-and-use)
+## [General overview and use](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/General-overview-and-use)  
+Click on the headline. Here you find some basic information if you're new to SpriteKit.
 ## Classes  
 * [iOSLibSKSCene](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKSCene): A iOSLibSKNode subclass that is the base node attached to a iOSLibSKView in order to show content.
 * [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode): The base class of visible objects in a SKView.
