@@ -55,3 +55,12 @@ You will most likely want to address a SKNode by its name property. Please refer
   
 **ChildNodes** (Name As CFStringRef) As iOSLibArray Of iOSLibSKNode: The same as above, but returns an array.  
   
+**ContainsPoint** (APoint As NSPoint) As Boolean: Returns True if a Point in the node coordinate's system lies inside its bounding box.  
+  
+**ConvertPointFromNode** (aPoint as NSPoint, aNode as iOSLibSKNode) As NSPoint: Converts a point from another node's coordinate system to that of the current node.  
+  
+**ConvertPointToNode** (aPoint as NSPoint, aNode as iOSLibSKNode) As NSPoint: Converts a point from the node's coordinate system to that of another node.  
+  
+**InParentHierarchy** (anotherNode as iOSLibSKNode) As Boolean: True if the node is in the children hierarchy of anotherNode.  
+  
+
