@@ -6,9 +6,10 @@ Currently iOSLib is included here (that's why the name is so long), but I plan t
 # Contents
 ## [General overview and use](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/General-overview-and-use)
 ## Classes  
-* [iOSLibSKView](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKView): An implementation of SKView, the class to view SpriteKit content in.  
+* [iOSLibSKSCene](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKSCene): A iOSLibSKNode subclass that is the base node attached to a iOSLibSKView in order to show content.
 * [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode): The base class of visible objects in a SKView.
-    
+* [iOSLibSKView](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKView): An implementation of SKView, the class to view SpriteKit content in.  
+      
 ## Disclaimer
 This software is delivered AS IS. You are free to use it in your project, modify it according to your needs and you are very welcome to share your contributions too.
 I can not guarantee for data loss, computer problems and all that stuff that may arise from using the classes and methods, but I do guarantee that I use them myself
