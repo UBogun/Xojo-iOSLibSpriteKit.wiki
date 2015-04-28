@@ -12,7 +12,7 @@ You will most likely want to address a SKNode by its name property. Please refer
 **Constructor** (SKSFileName As CFStringRef): This loads in theory a new node by loading an .SKS archive file you created with XCode that you dragged or copied into your project. I could not text this method yet and would be grateful for feedback!  
   
 ## Properties
-** AccumulatedFrame** As NSRect (read-only): Gives you the frame that contains the node’s plus all its subnode's frames rectangles.  
+**AccumulatedFrame** As NSRect (read-only): Gives you the frame that contains the node’s plus all its subnode's frames rectangles.  
   
 **Children** As iOSlibArray (read-only): An array of all the subnodes of this node.  
   
@@ -20,3 +20,30 @@ You will most likely want to address a SKNode by its name property. Please refer
 
 **Frame** As NSRect (read-only): The frame of the node's content in the parent's coordinates without the subnodes' frames.
   
+**Name** As Text: Use this property to find instances or identities of nodes.  
+  
+**Parent** As iOSLiSKNode (read-only): You guessed right!  
+  
+**Paused** As Boolean: If True, no actions attached to the node and its children are processed during scene updates.   
+  
+**PhysicsBody** As iOSLibSKPhysicsBody: Here you can attach a Physicsbody object to the node that enables you to detect collisions and excert physical forces on it.  
+  
+**Position** As NSPoint: The position of the node in its parent coordinates.  
+  
+**Scene** As iOSLibSKScene (read-only): If the node is attached to a scene, you can find out about it here.  
+  
+**Speed** As Double: A speed modifier determining the speed of node actions with relation to its parent. A value of 2 makes the actions run twice as fast.  
+  
+**UserData** As iOSLibMutableDictionary: An optional dictionary you can use for custom data.  
+  
+**UserInteractionEnabled** As Boolean: If True, the node receives touch events. Default False.  
+  
+**XScale** As Double: A width modifier for the node and its descendants.  
+  
+**YScale** As Double: A height modifier for the node and its descendants.  
+  
+**ZPosition** As Double: Determines the layer height in relation to the node's parent. A positive value moves it closer to the viewer, a negative further to the background.  
+  
+**ZRotation** As Double: The counterclockwise rotation in radians around the node's center.  
+  
+
