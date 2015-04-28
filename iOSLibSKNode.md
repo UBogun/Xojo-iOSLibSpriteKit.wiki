@@ -14,11 +14,15 @@ You will most likely want to address a SKNode by its name property. Please refer
 ## Properties
 **AccumulatedFrame** As NSRect (read-only): Gives you the frame that contains the node’s plus all its subnode's frames rectangles.  
   
+**Alpha** As Double: The transparency of the node with 0 = fully transparent and 1 = fully opaque.  
+  
 **Children** As iOSlibArray (read-only): An array of all the subnodes of this node.  
   
 **ExecutesActions** As Boolean (read-only): True if the node is currently performing any actions.
 
 **Frame** As NSRect (read-only): The frame of the node's content in the parent's coordinates without the subnodes' frames.
+  
+**Hidden** As Boolean: Think of this property as a combination of (not (Enabled and Visible)).  
   
 **Name** As Text: Use this property to find instances or identities of nodes.  
   
@@ -88,6 +92,8 @@ You will most likely want to address a SKNode by its name property. Please refer
 **RunActionWithEvent** (Action As iOSLibSKAction): Runs an action on the node, firing ActionFinished Event on completion.  
   
 **RunActionWithKey** (Action As iOSLibSKAction, Key as CFStringREf): Runs an action on the node and saves it on it for further references under the name Key.  
+  
+**RunBlockOnChildren** (Childname as CFStringRef, Block As iOSBlock): Runs a Block on all children that match the name property. Block takes a Ptr to the current iosLibSKNode and a byref Boolean _stop_ that you can set to True to cancel further children processing. See _ RunBlockOnChildrenTemplate_ method for the set-up.  
   
 **SetScale** (Factor As Double): Resizes the node, a shortcut for _XScale_ and _YScale_.  
   
