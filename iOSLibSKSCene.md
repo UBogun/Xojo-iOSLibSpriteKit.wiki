@@ -25,3 +25,23 @@ There is also a _iOSLibSKSCeneWithInterface_ subclass that is meant for use in a
   
 **View** As iOSLibSKView (read-only): Returns the view the scene is attached to if any.  
   
+##Events
+**DidApplyConstraints**(): Fires when the view calculated the constraints of its contents.  
+  
+**DidBeginContact** (Contact as iOSLibPhysicsContact): Fires when two child nodes carrying iOSLibPhysicsBodies with appropriate settings collide. _Contact_ gives you information on them.  
+  
+**DidChangeSize** (OldSize As NSSize): Fires when the scene resized, forwarding you the previous size.  
+  
+**DidEndContact** (Contact as iOSLibPhysicsContact): Fires when two child nodes carrying iOSLibPhysicsBodies with appropriate settings lose contact to each other. _Contact_ gives you information on them.  
+  
+**DidEvaluteActions**(): Fires when the scene calculated the actions attached to its children.  
+  
+**DidFinishUpdate**(): Fires when the scene has updated its visual representation.  
+  
+**DidMoveToView** (View As iOSLibSKView): Fires when the scene was attached to a view.  
+  
+**DidSimulatePhysics**(): Fires when the scene calculated the physics on its children.  
+  
+**SceneUpdate** (CurrentTime As Double): This event fires once per frame, as long as the scene is presented in a view and not paused. CurrentTime gives you the system time. It is the first event that is called during a scene update and ideal for timed actions – you can calculate the passed time and with that simulate a timer that runs synchronous with your screen updates.  
+  
+**WillMoveFromView** (View As iOSLibSKView): Fires when the Scene will leave the view.
