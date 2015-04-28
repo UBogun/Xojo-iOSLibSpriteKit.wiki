@@ -93,7 +93,7 @@ You will most likely want to address a SKNode by its name property. Please refer
   
 **RunActionWithKey** (Action As iOSLibSKAction, Key as CFStringREf): Runs an action on the node and saves it on it for further references under the name Key.  
   
-**RunBlockOnChildren** (Childname as CFStringRef, Block As iOSBlock): Runs a Block on all children that match the name property. Block takes a Ptr to the current iosLibSKNode and a byref Boolean _stop_ that you can set to True to cancel further children processing. See _ RunBlockOnChildrenTemplate_ method for the set-up.  
+**RunBlockOnChildren** (Childname as CFStringRef, Block As iOSBlock): Runs a Block on all children that match the name property. Block takes a Ptr to the current iosLibSKNode and a byref Boolean _stop_ that you can set to True to cancel further children processing. See _RunBlockOnChildrenTemplate_ method for the set-up.  
   
 **SetScale** (Factor As Double): Resizes the node, a shortcut for _XScale_ and _YScale_.  
   
