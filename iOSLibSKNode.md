@@ -91,5 +91,6 @@ You will most likely want to address a SKNode by its name property. Please refer
   
 **SetScale** (Factor As Double): Resizes the node, a shortcut for _XScale_ and _YScale_.  
   
-
+##Event
+**ActionFinished**(): An event being fired after a _RunActionWithEvent_ method completed.
   
