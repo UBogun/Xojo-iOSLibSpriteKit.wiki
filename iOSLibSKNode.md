@@ -9,7 +9,7 @@ You will most likely want to address a SKNode by its name property. Please refer
 ## Constructors
 **Constructor** (): Creates a new, empty iOSLibSKNode.  
   
-**Constructor** (SKSFileName As CFStringRef): This loads in theory a new node by loading an .SKS archive file you created with XCode that you dragged or copied into your project. I could not text this method yet and would be grateful for feedback!  
+**Constructor** (SKSFileName As CFStringRef): This loads a new node by loading an .SKS archive file you created with XCode that you dragged or copied into your project. Don't forget to add the image files to your project too! You can find a project to try [at this raywenderlich.com tutorial.](http://www.raywenderlich.com/80917/sprite-kit-inverse-kinematics-swift) (look for "download starter project")
   
 ## Properties
 **AccumulatedFrame** As NSRect (read-only): Gives you the frame that contains the node’s plus all its subnode's frames rectangles.  
