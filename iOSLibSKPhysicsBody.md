@@ -46,9 +46,9 @@ _The following constructors have been implemented as shared methods because thei
   
 **CategoryBitMask** As UInt32: With this value you define the category class(es) the PhysicsBody belongs to. They are being used for Contact- and Collision tests. As an example:  
 _Somewhere in your project, define object categories as constants with binary values, like_  
-`Const BackgroundObject As Uint32 = 1
-Const PlayerSprite As Uint32 = 2
-Const EnemySprite As UInt32 = 4
+`Const BackgroundObject As Uint32 = 1  
+Const PlayerSprite As Uint32 = 2  
+Const EnemySprite As UInt32 = 4  
 Const BulletSprite As UInt32 = 8` _and so on._  
   
 _When you define your PhysicsBody, assign the CategoryBitMask one or more classes by or'ing them:_  
