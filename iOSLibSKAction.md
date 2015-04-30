@@ -82,5 +82,42 @@ _If you prefer to enter degrees, simply use the _Double.DegreetoRadians_ extensi
 **RotateToAngle** (Angle as Double, Duration As Double, _opt._ ShortestUnitArc As Boolean = False): Rotates the node to an absolut angle in radians. Non-Reversible.  
 If _ShortestUnitArc_ is True, the rotation is performed in the shortest angle to its end value.  
 
+**RunActionOnChild** (Action as iOSLibSKAction, Childname as CFStringRef): Lets you run a provided action on a child of the node which you call by its name.  
   
+**RunBlock** (Block As iOSBlock): This lets you fully customize your actions. Simply create a method somewhere in your project and create a Block with `Dim myBlock As New iOSBlock (AddressOf customMethodName)` and then pass it to his method.  
+  
+**ScaleBy** (Scale As Double, Duration As Double): Modfies the _Scale_ property of the node by the relative value provided. Reversible.  
+  
+**ScaleTo** (Scale As Double, Duration As Double): Sets the _Scale_ property of the node to the absolute value provided. Non-Reversible.  
+   
+**ScaleXBy** (XScale As Double, Duration As Double): Modfies the _XScale_ property of the node by the relative value provided. Reversible.  
+   
+**ScaleXTo** (XScale As Double, Duration As Double): Sets the _XScale_ property of the node to the absolute value provided. Non-Reversible.  
+  
+**ScaleXYBy** (XScale As Double, YScale As Double, Duration As Double): Modfies the _XScale_ and the _YScale_ property of the node by the relative values provided. Reversible.  
+   
+**ScaleXYTo** (XScale As Double, YScale As Double, Duration As Double): Sets the _XScale_ and the _YScale_ property of the node to the absolute values provided. Non-Reversible.  
 
+**ScaleYBy** (YScale As Double, Duration As Double): Modfies the _YScale_ property of the node by the relative value provided. Reversible.  
+   
+**ScaleYTo** (XScale As Double, Duration As Double): Sets the _YScale_ property of the node to the absolute value provided. Non-Reversible.  
+  
+**Sequence** (ActionArray As iOSLibArray of iOSLibSKAction): Creates an action with the supplied actions running consecutively.  
+  
+**Sequence** (ActionArray() As ParamArray of iOSLibSKAction): The same but you can pass a comma-separated list of SKActions.  
+  
+**SetTexture** (Texture as iOSLibSKTexture, _opt._ Resize as boolean = false): Immediately changes the texture of a SpriteNode to the new. Resizes the node to the Texture's size if _Resize_ is True. Non-Reversible.  
+  
+**SpeedBy** (Speed As Double, Duration As Double): Modifies the node's animation speed by the new value. Reversible.  
+  
+**SpeedTo** (Speed As Double, Duration As Double): Sets the node's animation speed to the new value. Non-Reversible.  
+  
+**StrengthBy** (strength as single, duration as Double): Modifies the Physic's field _Strength_ by the value. Reversible.  
+  
+**StrengthTo** (strength as single, duration as Double): Sets the Physic's field _Strength_ to the value. Non-Reversible.  
+  
+**Unhide**(): Sets the _Hidden_ property of the node to False. See _Hide_. Reversible. _Has no duration!_  
+  
+**Wait** (Duration As Double, _opt._ DurationRange As Double): Waits for the determined time in seconds. Variies this value by a random value ± half of _DurationRange_.  
+  
+## Properties  
