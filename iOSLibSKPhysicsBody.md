@@ -52,10 +52,37 @@ Const EnemySprite As UInt32 = 4
 Const BulletSprite As UInt32 = 8` _and so on._  
   
 _When you define your PhysicsBody, assign the CategoryBitMask one or more classes by or'ing them:_  
-`myPhysicsBody.CategoryBitMask = EnemySprite Or BulletSprite` _ which would create a PhysicsBody that belongs to the EneymySprite and to the BulletSprite class.  
-
+`myPhysicsBody.CategoryBitMask = EnemySprite Or BulletSprite` _ which would create a PhysicsBody that belongs to the EnemySprite and to the BulletSprite class.  
   
-
+**Charge** As Double: An electrical charge used by electromagnetic field simulations.  
   
- 
+**CollisionBitMask** As UInt32: Like written under _CategoryBitMask_, use this value to determine CategoryBitMask values for other PhysicsBodies. Only collisions from bodies with appropriate values will be registered.  
+  
+**ContactTestBitMask** As UInt32: Like above, but used to register contacts with classes of bodies that have an appropriate BitMask value.  
+  
+**Density** As Double: The density of the object in kilograms per square meter. Connected to _Mass_. Default 1.0. 
+  
+**Dynamic** As Boolean: If True, the body is moved by the physics simulation. Default True.  
+  
+**FieldBitMask** As UInt32: Like the BitMasks above, but used to register which kinds of Physics Fields can exert forces on the body.    
+  
+**Friction** As Double: The roughness of the surface which applies a frictional force to bodies in contact with this one. Must be between 0.0 and 1.0. Default is 0.2.  
+  
+**Joints** As iOSLibArray Of iOSLibSKPhysicsJoints (read-only): An array of the joints that were added to the body.  
+  
+**LinearDamping** As Double: Simulates fluid or air-friction forces on the body. Ranges between 0 (no damping) and 1.0 (full damping). Default is 0.1.  
+  
+**Mass** As Double: The mass of the body in kilograms. Interacts with _Density_ and _Area_.  
+  
+**Node** As iOSLibSKNode (read-only): The node the body is connected to.  
+  
+**Pinned** As Boolean: If True, the node's position is fixed relative to its parent. It can still interact by rotation in response to contact with other bodies. 
+  
+**PreciseCollisionDetection** As Boolean: For fast moving objects, you should set this property to True so you don't miss any collisions. Will increase resource consumption of the app. Default False.   
+  
+**Resting** As Boolean: Is automatically set to true if the object is at rest.  
+  
+**Restitution** As Double: The bounciness of the body. Determines how much energy the body loses when it bounces off another object. Must be between 0.0 and 1.0. Default is 0.2.  
+  
+**Velocity** As CGVector: The movement vector of the body in meters per second.  
   
