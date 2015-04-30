@@ -37,4 +37,6 @@ If _OrientToPath_ Is True, changes the node's _ZRotation_ value so it faces the 
   
 **FollowPathOrientedWithSpeed** (aPath as iOSLibCGPath, asOffset as Boolean, orientToPath as Boolean, Speed As Double): Almost the same as above, but takes the speed in points per second instead of the duration.  
   
- 
+**FollowPathWithDuration** (aPath as iOSLibCGPath, Duration As Double): Makes the node follow a certain Path.   
+
+**FollowPathWithSpeed** (aPath as iOSLibCGPath, Speed As Double): Makes the node follow a certain Path.   
