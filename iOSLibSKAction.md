@@ -76,3 +76,11 @@ If _WaitForCompletion_ is true, the action completes after playing the sound. Th
   
 **ResizeToWidth** (Width as Double, Duration As Double): Resizes the node width to the absolute value provided. Non-Reversible.  
   
+**RotateByAngle** (Angle as Double, Duration As Double): Rotates the node by a relative angle in radians. Reversible.  
+_If you prefer to enter degrees, simply use the _Double.DegreetoRadians_ extension method._   
+  
+**RotateToAngle** (Angle as Double, Duration As Double, _opt._ ShortestUnitArc As Boolean = False): Rotates the node to an absolut angle in radians. Non-Reversible.  
+If _ShortestUnitArc_ is True, the rotation is performed in the shortest angle to its end value.  
+
+  
+
