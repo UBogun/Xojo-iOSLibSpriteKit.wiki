@@ -35,6 +35,6 @@ _Please note that `iOSLibArray` carries a `TextureArray` shared method which you
 If _asOffset_ is True, does not take the path as absolute values but starts it from the current position of the node.  
 If _OrientToPath_ Is True, changes the node's _ZRotation_ value so it faces the center of the path. Reversible.   
   
-*FollowPathOrientedWithSpeed** (aPath as iOSLibCGPath, asOffset as Boolean, orientToPath as Boolean, Speed As Double): Almost the same as above, but takes the speed in points per second instead of the duration.  
+**FollowPathOrientedWithSpeed** (aPath as iOSLibCGPath, asOffset as Boolean, orientToPath as Boolean, Speed As Double): Almost the same as above, but takes the speed in points per second instead of the duration.  
   
  
