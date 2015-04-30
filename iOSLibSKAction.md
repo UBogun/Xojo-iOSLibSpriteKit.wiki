@@ -13,6 +13,6 @@ _There is no single constructur for this class. Too many similar parameters woul
 **AnimateWithTextures** (Textures As iOSLibArray of iOSLibSKTexture, TimePerFrame As Double, _opt._ Resize As Boolean, _opt._ Restore As Boolean): This animation loops the texture of the node once through the array, pausing TimePerFrame seconds between each. Reversible.  
 If _Resize_ Is True, the node is resized to match each texture's size. If no, the sprite size remains constant.  
 If _Restore_ is True, the sprite is returned to the texture it carried before the animation started.  
-_Please note that ìOSLibArray` carries a `TextureArray` shared method which you can pass a comma-separated list of image names, returning you a TextureArray to pass to this method.  
+_Please note that `iOSLibArray` carries a `TextureArray` shared method which you can pass a comma-separated list of image names, returning you a TextureArray to pass to this method._  
 
   
