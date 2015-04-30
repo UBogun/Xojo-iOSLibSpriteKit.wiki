@@ -18,7 +18,7 @@ _There is no single constructur for this class. Too many similar parameters woul
   
 **FromPoints** (ParamArray Points() As NSPoint): Convenience construction method that takes the points as a comma-separated list.  
   
-FromSplinePoints (PointArray As iOSLibArray Of NSPoint, _opt._ Count As UInteger = 0): Similar to FromPoints, but uses splines to connect the points. If you define count, only the count number of points are used.   
+**FromSplinePoints** (PointArray As iOSLibArray Of NSPoint, _opt._ Count As UInteger = 0): Similar to FromPoints, but uses splines to connect the points. If you define count, only the count number of points are used.   
   
 **FromSplinePoints** (ParamArray Points() As NSPoint): Convenience construction method that takes the points as a comma-separated list.  
 
