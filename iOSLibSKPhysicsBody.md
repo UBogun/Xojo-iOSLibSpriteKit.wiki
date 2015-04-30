@@ -1,6 +1,6 @@
 **Inherits from [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject)**  
 **Memory leak check: not yet done**  
-**Status: Fairly complete**, 
+**Status: complete** 
 
 This is an implementation of SKPhysicsBody, the iOS native class for adding physics and collision interactivity to SKNodes. You will need to attach a physics body to a node whenever you want one of these features for it.  
   
@@ -85,4 +85,13 @@ _When you define your PhysicsBody, assign the CategoryBitMask one or more classe
 **Restitution** As Double: The bounciness of the body. Determines how much energy the body loses when it bounces off another object. Must be between 0.0 and 1.0. Default is 0.2.  
   
 **Velocity** As CGVector: The movement vector of the body in meters per second.  
+  
+## Methods  
+**ApplyAngularImpulse** (Impulse As Double): Applies an impulse (in Newton-seconds) that imparts angular momentum to the body.  
+  
+**ApplyForce** (Vector as CGVector, _opt._ atPoint As NSPoint): Applies a force (measured in Newtons) to the PhysicsBody. If you define _atPoint_ in scene coordinates, at that point, in the other case at its center.  
+  
+**ApplyImpulse** (Impulse As CGVector, _opt._ atPoint As NSPoint): Applies an impulse (in Newton-seconds) with an optional atPoint in scene coordinates.  
+  
+**ApplyTorque** (Torque As Double): Applies an angular acceleration of the body without causing linear acceleration.
   
