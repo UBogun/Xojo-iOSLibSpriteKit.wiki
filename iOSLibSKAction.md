@@ -43,5 +43,5 @@ If _OrientToPath_ Is True, changes the node's _ZRotation_ value so it faces the 
   
 **Group** (ActionGroup As iOSLibArray Of iOSLibSKAction): Takes an array of actions and makes them perform simultaneously.  
 _Please note `iOSLibArray`carries an `ObjectArray`shared method which you can pass a comma-separated list of iOSLibGeneralObjects, so a method call could look like_  
-`Dim myGroup As iOSLibSKAction = iOSLibSKAction.Group (iosLibSKAction.FadeIn (10), iosLibSKAction.PlaySound ("Appearance.mp3"), iosLibSKAction.MoveToX (150))`  
+`Dim myGroup As iOSLibSKAction = iOSLibSKAction.Group (iOSLibMutableArray.ObjectArray(iosLibSKAction.FadeIn (10), iosLibSKAction.PlaySound ("Appearance.mp3"), iosLibSKAction.MoveToX (150)))`  
   
