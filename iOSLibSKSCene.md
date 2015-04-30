@@ -1,4 +1,4 @@
-**Inherits from [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode)**  
+**Inherits from [iOSLibSKEffectNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKEffectNode)**  
 **Memory leak check: not yet done**  
 **Status: complete**  
 
