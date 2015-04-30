@@ -1,6 +1,6 @@
 **Inherits from [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject)**  
 **Memory leak check: not yet done**  
-**Status: Fairly complete**, 
+**Status: Fairly complete**, ReachtoNode methods missing because there is no SKJointNode yet.
 
 This is an implementation of SKAction, the iOS native class for actions attached to s SKSpriteNode.  
 As the name suggests, this is where the action goes, on the GPU, and highly customizable.
