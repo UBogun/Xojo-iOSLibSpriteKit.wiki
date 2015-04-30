@@ -15,4 +15,6 @@ If _Resize_ Is True, the node is resized to match each texture's size. If no, th
 If _Restore_ is True, the sprite is returned to the texture it carried before the animation started.  
 _Please note that `iOSLibArray` carries a `TextureArray` shared method which you can pass a comma-separated list of image names, returning you a TextureArray to pass to this method._  
 
+**Colorize** (aColor as ioslibcolor, Blendfactor as Double, Duration As Double): Animates the _BlendColor_ property of a node together with the BlendFactor to the new values over _Duration_ seconds. Non-Reversible.  
   
+**Colorize** (Blendfactor as Double, Duration As Double): Same as above, but uses the node's _BelendColor_ property. Non-Reversible.  
