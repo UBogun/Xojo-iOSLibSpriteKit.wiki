@@ -57,3 +57,10 @@ see also _Sequence_.
 **MoveToX** (X As Double, Duration As Double): Moves the node to a new x position. Non-Reversible.  
   
 **MoveToY** (Y As Double, Duration As Double): Moves the node to a new x position. Non-Reversible.  
+  
+**PerformSelector** (SEL As Ptr, Target As iOSLibSKNode): With this method you can create an action that calls a native iOS method on the selected node. You can get the _SEL_ to a method by calling the _NSSelectorFromString_ (SelectorName As CFStringRef) global method of the _ObjectiveCRuntime_ module.  
+_Please note this method takes a target, so it does not perform necessarily on the node you attach this action to._  
+  
+**PlaySound** (SoundName As CFStringRef, _opt._ WaitForCompletion As Boolean = False): Plays a sound from a soundfile you copied or dragged into your project. _Needs the soundfilename with extension!_  
+If _WaitForCompletion_ is true, the action completes after playing the sound. This is important if you call it with a Block, an event or as part of a Sequence.    
+  
