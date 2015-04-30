@@ -10,6 +10,7 @@ Click on the headline. Here you find some basic information if you're new to Spr
 * [iOSLibSKSCene](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKSCene): A iOSLibSKNode subclass that is the base node attached to a iOSLibSKView in order to show content.  
 * [iOSLibSKEffectNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKEffectNode): A node that allows you to attach a CIFilter object to its visual representation.  
 * [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode): The base class of visible objects in a SKView.   
+* [iOSLibSKSpriteNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKSpriteNode): A SKNode subclass which is used to draw textures and colored frames on screen.
 * [iOSLibSKView](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKView): An implementation of SKView, the class to view SpriteKit content in.  
   
 ## Controls  
