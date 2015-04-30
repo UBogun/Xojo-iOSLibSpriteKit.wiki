@@ -7,12 +7,9 @@ Currently iOSLib is included here (that's why the name is so long), but I plan t
 ## [General overview and use](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/General-overview-and-use)  
 Click on the headline. Here you find some basic information if you're new to SpriteKit.
 ## Classes  
-* [iOSLibSKSCene](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKSCene): A iOSLibSKNode subclass that is the base node attached to a iOSLibSKView in order to show content.
-* [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode): The base class of visible objects in a SKView.   
-_IOSLibSKNode Subclasses:_  
+* [iOSLibSKSCene](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKSCene): A iOSLibSKNode subclass that is the base node attached to a iOSLibSKView in order to show content.  
 * [iOSLibSKEffectNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKEffectNode): A node that allows you to attach a CIFilter object to its visual representation.  
-
-***   
+* [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode): The base class of visible objects in a SKView.   
 * [iOSLibSKView](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKView): An implementation of SKView, the class to view SpriteKit content in.  
   
 ## Controls  
