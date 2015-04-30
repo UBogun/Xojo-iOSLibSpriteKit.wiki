@@ -7,10 +7,16 @@ As the name suggests, this is where the action goes, on the GPU, and highly cust
 In general, you do not have to use SKAction objects and can program your sprite animations during one of the several Scene events by hand. SKactions, on the other hand, can free you from timer handling and can be very comfortable, because you can save them on a node and call them later again by their name.
 
 ## Constructors
-**Constructor** (): Creates a new, empty iOSLibSKNode.  
+_There is no single constructur for this class. Too many similar parameters would have meant to create a lot of subclasses, and we already have that many Node subclasses!. Instead, there is only one iOSLibSKAction class now without any usual constructor but with shared method constructors. The way to use it in Xojo is like_   
+`Dim myAction As iOSLibSKAction = iOSLibSKAction.FadeIn (FadeInTime)`   
   
-**Constructor** (SKSFileName As CFStringRef): This loads a new node by loading an .SKS archive file you created with XCode that you dragged or copied into your project. Don't forget to add the image files to your project too! You can find a project to try [at this raywenderlich.com tutorial.](http://www.raywenderlich.com/80917/sprite-kit-inverse-kinematics-swift) (look for "download starter project")
+**AnimateWithTextures** (Textures As iOSLibArray of iOSLibSKTexture, TimePerFrame As Double, _opt._ Resize As Boolean, _opt._ Restore As Boolean): This animation loops the texture of the node once through the array, pausing TimePerFrame seconds between each. Reversible.  
+If _Resize_ Is True, the node is resized to match each texture's size. If no, the sprite size remains constant.  
+If _Restore_ is True, the sprite is returned to the texture it carried before the animation started.  
+_Please note that ìOSLibArray`carries a `TextureArray`shared method which you can pass a comma-separated list of image names, returning you a TextureArray to pass to this method.  
+
   
+   
 ## Properties
 **AccumulatedFrame** As NSRect (read-only): Gives you the frame that contains the node’s plus all its subnode's frames rectangles.  
   
