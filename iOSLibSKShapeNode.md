@@ -1,6 +1,6 @@
 **Inherits from [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode)**  
 **Memory leak check: not yet done**  
-**Status: fairly complete**, Shader missing because there is no SKShader class yet.    
+**Status: fairly complete**, StrokeShader missing because there is no SKShader class yet.    
 
 A SKShapeNode is a node subclass used for drawing geometric shapes.  
 
@@ -40,3 +40,23 @@ _There is no single constructur for this class. Too many similar parameters woul
   
 **FillColor** As iOSLibColor: The Color that the shape is filled with. Default ClearColor.
  
+**FillTexture** As iOSLibSKTexture: If you set this property, the shape will be filled with the texture and its _FillColor_ property is ignored.   
+  
+**GlowWidth** As Double: A Glow that emits from the shape's line. Default 0.0.  
+  
+**LineCap** As CGLineCap: Lets you select between Butt, Round or Square Line ends. Default is Butt.  
+  
+**LineJoin** As CGLineJoin: Lets you select between Miter, Rounded or Beveled line joins. Default is Bevel.  
+  
+**LineLength** As Double (read-only): The line length defined by the shapenode.  
+  
+**LineWidth** As Double: The width of the strokes. Default is 1.0. _A width above 2.0 may cause rendering artifacts._  
+  
+**MiterLimit** As Double: If _LineJoin_ is set to `Miter`, the drawing routine uses this value as a limit to determine if the lines should be connected with a bevel instead of a miter. Sprite Kit divides the length of the miter by the line width. If the result is greater than the miter limit, Sprite Kit converts the style to a bevel.  
+  
+**Path** As iOSLibSGPath: The path of the shapenode, defined in the node's coordinate space.  
+  
+**StrokeColor** As iOSLibColor: What the name suggests.  
+  
+**StrokeTexture** As iOLibSKTexture: An optional texture that will be drawn on the lines instead of the _StrokeColor_.  
+  
