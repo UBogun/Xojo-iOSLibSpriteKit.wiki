@@ -13,7 +13,7 @@ _There is no single constructur for this class. Too many similar parameters woul
 **AnimateWithTextures** (Textures As iOSLibArray of iOSLibSKTexture, TimePerFrame As Double, _opt._ Resize As Boolean, _opt._ Restore As Boolean): This animation loops the texture of the node once through the array, pausing TimePerFrame seconds between each. Reversible.  
 If _Resize_ Is True, the node is resized to match each texture's size. If no, the sprite size remains constant.  
 If _Restore_ is True, the sprite is returned to the texture it carried before the animation started.  
-_Please note that `iOSLibArray` carries a `TextureArray` shared method which you can pass a comma-separated list of image names, returning you a TextureArray to pass to this method._  
+_Please note that `iOSLibMutableArray` carries a `TextureArray` shared method which you can pass a comma-separated list of image names, returning you a TextureArray to pass to this method._  
 
 **Colorize** (aColor as ioslibcolor, Blendfactor as Double, Duration As Double): Animates the _BlendColor_ property of a node together with the BlendFactor to the new values over _Duration_ seconds. Non-Reversible.  
   
@@ -42,6 +42,6 @@ If _OrientToPath_ Is True, changes the node's _ZRotation_ value so it faces the 
 **FollowPathWithSpeed** (aPath as iOSLibCGPath, Speed As Double): Makes the node follow a certain Path.   
   
 **Group** (ActionGroup As iOSLibArray Of iOSLibSKAction): Takes an array of actions and makes them perform simultaneously.  
-_Please note `iOSLibArray`carries an `ObjectArray`shared method which you can pass a comma-separated list of iOSLibGeneralObjects, so a method call could look like_  
+_Please note `iOSLibMutableArray`carries an `ObjectArray`shared method which you can pass a comma-separated list of iOSLibGeneralObjects, so a method call could look like_  
 `Dim myGroup As iOSLibSKAction = iOSLibSKAction.Group (iOSLibMutableArray.ObjectArray(iosLibSKAction.FadeIn (10), iosLibSKAction.PlaySound ("Appearance.mp3"), iosLibSKAction.MoveToX (150)))`  
   
