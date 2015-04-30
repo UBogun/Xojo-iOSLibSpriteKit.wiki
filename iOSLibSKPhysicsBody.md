@@ -20,12 +20,42 @@ _Please note that `iOSLibMutableArray` carries an `ObjectArray` shared method to
   
 **Constructor** (Texture As iOSLibSKTexture, AlphaTreshold As Single, _opt._ Size As NSSize): Same as above, but takes only this texels into account that have an alpha value above the Threshold.  
   
-_The following constructors have been implemented as shared methods because their parameters are the same:_  
+_The following constructors have been implemented as shared methods because their parameters are the same and they create special kinds of PhysicsBodies: Edges:_  
+**Edges have no volume or mass and a _Dynamic_ property of 0. They may only collide with volume-based PhysicsBodies.**    
   
-**EdgeChain** (Path As iOSLibPath): Creates a new Edge Chain PhysicsBody from Path. Edges have no volume or mass and a _Dynamic_ property of 0. They may only collide with volume-based PhysicsBodies.  
+**EdgeChain** (Path As iOSLibPath): Creates a new Edge Chain PhysicsBody from Path. 
+  
+**EdgeLoop** (Path As iosLibCGPath): The same as above. The difference is an EdgeLoop gets closed automatically if you didn't.  
+  
+**EdgeLoop** (Rect As NSRect): Creates a Rectangular EdgeLoop the size you provided.  
+  
+**EdgeLoop** (Point1 As NSPoint, Point2 As NSPoint): Creates an EdgeLoop that connects two points.  
+  
+## Properties
+**AffectedByGravity** As Boolean: If true, the PhysicsBody is affected by the PhysicsWorld's gravity and gravitational forces of other PhysicsFields. Default True.  
+  
+**AllContactedBodies** As iOSLibArray Of iOSLibSKPhysicsBody (read-only): An array of all the PhysicsBodies the Body has currently contact with. See _ContactTestBitMask_.  
+  
+**AllowsRotation** As Boolean: If True, the Body is subject to angular forces and impulses applied to it. Default True. _Ignored on Edge-based PhysicsBodies._  
+  
+**AngularDamping** As Double: Simulates fluid or air-friction forces on the body. Ranges between 0 (no damping) and 1.0 (full damping). Default is 0.1.  
+  
+**AngularVelocity** As Double: The angular speed of the Body in radians per seconds.  
+  
+**Area** As Double (read-only): The area covered by the PhysicsBody in square meter.  
+  
+**CategoryBitMask** As UInt32: With this value you define the category class(es) the PhysicsBody belongs to. They are being used for Contact- and Collision tests. As an example:  
+_Somewhere in your project, define object categories as constants with binary values, like_  
+`Const BackgroundObject As Uint32 = 1
+Const PlayerSprite As Uint32 = 2
+Const EnemySprite As UInt32 = 4
+Const BulletSprite As UInt32 = 8` _and so on._  
+  
+_When you define your PhysicsBody, assign the CategoryBitMask one or more classes by or'ing them:_  
+`myPhysicsBody.CategoryBitMask = EnemySprite Or BulletSprite` _ which would create a PhysicsBody that belongs to the EneymySprite and to the BulletSprite class.  
+
   
 
   
  
   
-
