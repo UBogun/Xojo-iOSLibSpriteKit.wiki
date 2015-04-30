@@ -44,4 +44,10 @@ If _OrientToPath_ Is True, changes the node's _ZRotation_ value so it faces the 
 **Group** (ActionGroup As iOSLibArray Of iOSLibSKAction): Takes an array of actions and makes them perform simultaneously.  
 _Please note `iOSLibMutableArray`carries an `ObjectArray`shared method which you can pass a comma-separated list of iOSLibGeneralObjects, so a method call could look like_  
 `Dim myGroup As iOSLibSKAction = iOSLibSKAction.Group (iOSLibMutableArray.ObjectArray(iosLibSKAction.FadeIn (10), iosLibSKAction.PlaySound ("Appearance.mp3"), iosLibSKAction.MoveToX (150)))`  
+see also _Sequence_.  
   
+**Hide**(): Sets the _Hidden_ property of the node to True. See _Unhide_. Reversible. _Has no duration!_     
+  
+**MoveBy** (x as Double, y as Double, Duration As Double): Moves the node relative to its current position. Reversible.  
+  
+**MoveBy** (Delta As CGVector, Duration As Double): Moves the node relative to its current position but takes a CGVector structure. Reversible.  
