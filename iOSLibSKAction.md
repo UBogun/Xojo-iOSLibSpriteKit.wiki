@@ -84,7 +84,8 @@ If _ShortestUnitArc_ is True, the rotation is performed in the shortest angle to
 
 **RunActionOnChild** (Action as iOSLibSKAction, Childname as CFStringRef): Lets you run a provided action on a child of the node which you call by its name.  
   
-**RunBlock** (Block As iOSBlock): This lets you fully customize your actions. Simply create a method somewhere in your project and create a Block with `Dim myBlock As New iOSBlock (AddressOf customMethodName)` and then pass it to his method.  
+**RunBlock** (Block As iOSBlock, _opt._ Duration As Double): This lets you fully customize your actions. Simply create a method somewhere in your project and create a Block with `Dim myBlock As New iOSBlock (AddressOf customMethodName)` and then pass it to his method.  
+If you define _Duration_, the block is repeated as long as the action performs.  
   
 **ScaleBy** (Scale As Double, Duration As Double): Modfies the _Scale_ property of the node by the relative value provided. Reversible.  
   
@@ -121,3 +122,14 @@ If _ShortestUnitArc_ is True, the rotation is performed in the shortest angle to
 **Wait** (Duration As Double, _opt._ DurationRange As Double): Waits for the determined time in seconds. Variies this value by a random value ± half of _DurationRange_.  
   
 ## Properties  
+**Duration** As Double: The duration of the action in seconds.  
+  
+**ReversedAction** As iOSLibSKAction (read-only): Returns you the reversed action as a new action. _Please note that not all actions are reversible! In that case, a copy of the action is returned._  
+  
+**Speed** As Double: A speed factor that determines how fast the animation runs. Default is 1.0. 2.0  = twice as fast.  
+  
+**TimingFunction** As iOSBlock (write-only): Instead of using a pre-defined _TimingMode_, you can define a custom block that takes a Double As passed action time (between 0.0 and 1.0) and returns a Double as result for this time.  
+  
+**TimingMode** As iOSLibSKActionTimingMode: Lets you chose between Linear, EaseIn, EaseOut and EaseInEasOut modes.  
+  
+
