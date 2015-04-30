@@ -40,3 +40,8 @@ If _OrientToPath_ Is True, changes the node's _ZRotation_ value so it faces the 
 **FollowPathWithDuration** (aPath as iOSLibCGPath, Duration As Double): Makes the node follow a certain Path.   
 
 **FollowPathWithSpeed** (aPath as iOSLibCGPath, Speed As Double): Makes the node follow a certain Path.   
+  
+**Group** (ActionGroup As iOSLibArray Of iOSLibSKAction): Takes an array of actions and makes them perform simultaneously.  
+_Please note `iOSLibArray`carries an `ObjectArray`shared method which you can pass a comma-separated list of iOSLibGeneralObjects, so a method call could look like_  
+`Dim myGroup As iOSLibSKAction = iOSLibSKAction.Group (iosLibSKAction.FadeIn (10), iosLibSKAction.PlaySound ("Appearance.mp3"), iosLibSKAction.MoveToX (150))`  
+  
