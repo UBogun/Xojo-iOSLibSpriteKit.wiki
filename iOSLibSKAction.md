@@ -51,3 +51,9 @@ see also _Sequence_.
 **MoveBy** (x as Double, y as Double, Duration As Double): Moves the node relative to its current position. Reversible.  
   
 **MoveBy** (Delta As CGVector, Duration As Double): Moves the node relative to its current position but takes a CGVector structure. Reversible.  
+  
+**MoveTo** (aPoint As NSPoint, Duration As Double): Moves the node to a new position. Non-Reversible.  
+  
+**MoveToX** (X As Double, Duration As Double): Moves the node to a new x position. Non-Reversible.  
+  
+**MoveToY** (Y As Double, Duration As Double): Moves the node to a new x position. Non-Reversible.  
