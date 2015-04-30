@@ -34,7 +34,7 @@ _There is no single constructur for this class. Too many similar parameters woul
 
 
 ##Properties  
-** AntiAliased** as Boolean: Whether the path is smoothed when drawn. Default True.
+**AntiAliased** as Boolean: Whether the path is smoothed when drawn. Default True.
   
 **BlendMode** As SKBlendMode: Lets you determine the way your node is drawn on screen. Refer to [Apple Documentaton: Blend modes](https://developer.apple.com/library/ios/documentation/SpriteKit/Reference/SKNode_Ref/index.html#//apple_ref/c/econst/SKBlendModeAlpha) for the meaning of these values. Default is Alpha.  
   
