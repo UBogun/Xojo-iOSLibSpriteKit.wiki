@@ -18,3 +18,8 @@ _Please note that `iOSLibArray` carries a `TextureArray` shared method which you
 **Colorize** (aColor as ioslibcolor, Blendfactor as Double, Duration As Double): Animates the _BlendColor_ property of a node together with the BlendFactor to the new values over _Duration_ seconds. Non-Reversible.  
   
 **Colorize** (Blendfactor as Double, Duration As Double): Same as above, but uses the node's _BelendColor_ property. Non-Reversible.  
+  
+**FadeAlphaBy** (Factor As Double, Duration As Double): Creates an _Alpha_ relative animation over _Duration_ seconds. Reversible.  
+  
+**FadeAlphaTo** (Alpha As Double, Duration As Double): Creates an _Alpha_ animation to the new value over _Duration_ seconds. Non-Reversible.  
+  
