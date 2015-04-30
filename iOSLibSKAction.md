@@ -23,3 +23,12 @@ _Please note that `iOSLibArray` carries a `TextureArray` shared method which you
   
 **FadeAlphaTo** (Alpha As Double, Duration As Double): Creates an _Alpha_ animation to the new value over _Duration_ seconds. Non-Reversible.  
   
+**FadeIn** (Duration As Double): Need I say more?  
+  
+**FadeOut** (Duration As Double): And I think you guess this right too.  
+  
+**FalloffBy** (Factor As Single, Duration As Double): Creates a relative change in a PhysicsField _falloff_ value. Reversible.   
+   
+**FalloffTo** (Falloff As Single, Duration As Double): Creates a change in a PhysicsField _falloff_ value to the new value. Non-Reversible.   
+   
+
