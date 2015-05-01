@@ -5,7 +5,7 @@
 This is an implementation of SKTextureAtlas, a SpriteKit class that is used for handling collections of SKTextures for faster processing. Whenever you use textures that are always used together, you should put them in an Atlas.  
 You can create an Atlas file in XCode and load it directly (**untested!**) or create one from images or textures in code.  
   
-Please refer to [Apple Dev Docs](https://developer.apple.com/library/ios/documentation/SpriteKit/Reference/SKTextureAtlas/) for further information on SKTextureAtlas'.
+Please refer to [Apple Dev Docs](https://developer.apple.com/library/ios/documentation/SpriteKit/Reference/SKTextureAtlas/) for further information on SKTextureAtlases.
 
 ## Constructors
 **Constructor** (atlasName as CFStringRef): Creates a new atlas from an atlas file you copied or dragged into your project.  
