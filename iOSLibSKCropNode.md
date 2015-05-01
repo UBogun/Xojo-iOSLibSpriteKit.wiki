@@ -1,6 +1,6 @@
 **Inherits from [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode)**  
 **Memory leak check: not yet done**  
-**Status: complete*    
+**Status: complete**    
 
 A SKCropNode crops the pixels drawn by its children so that only some of them are rendered. You can use a SKCropNode for masking and implementing controls and game indicators.    
 
