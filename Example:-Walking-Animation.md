@@ -1,6 +1,6 @@
 In many cases you will want your sprites to show some kind of running, walking, flying … animation, in other words, a texture animation that loops thorugh some animation stages while your sprite is in motion. Like this one:  
   
-[Walking Bear](https://dl.dropboxusercontent.com/u/21200221/Xojo/WalkingBear.mov)
+[Walking Bear](https://dl.dropboxusercontent.com/u/21200221/Xojo/walkingbear.mov)
   
 It's easy to create such an animation!  
   
