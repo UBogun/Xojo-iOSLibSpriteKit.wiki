@@ -11,6 +11,7 @@ Click on the headline. Here you find some basic information if you're new to Spr
 * [iOSLibSKCropNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKCropNode): Implementation of SKCropNode, a SKNode subclass to mask node's content.
 * [iOSLibSKSCene](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKSCene): A iOSLibSKNode subclass that is the base node attached to a iOSLibSKView in order to show content.  
 * [iOSLibSKEffectNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKEffectNode): A node that allows you to attach a CIFilter object to its visual representation.  
+* [iOSLibSKLabelNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKLabelNode): Implementation of SKLabelNode, a SKNode subclass that displays text content. 
 * [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode): The base class of visible objects in a SKView.   
 * [iOSLibSKPhysicsBody](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKPhysicsBody): Implementation of SKPhysicsBody that you need for collision testing and physics simulations.  
 * [iOSLibSKPhysicsWorld](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKPhysicsWorld): Implementation of SKPhysicsWorld that defines basic properties for physics simulation.  
