@@ -1,6 +1,6 @@
 **Inherits from [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject)**  
 **Memory leak check: not yet done**  
-**Status: Fairly complete**, only _Constraints_ methods missing because there is no iOSLibSKConstraints class yet.
+**Status: Incomplete**, many constructors missing.
 
 This is an implementation of SKTexture, a SpriteKit class that can be applied to SpriteNodes and ShapeNodes or particels created by EmitterNodes. A texture object manages the texture data and graphics resources needed to render the image and prepares this data for fast rendering.  
 Please refer to [Apple Dev Docs](https://developer.apple.com/library/ios/documentation/SpriteKit/Reference/SKTexture_Ref/) for further information on SKTextures.
