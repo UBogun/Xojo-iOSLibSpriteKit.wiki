@@ -60,7 +60,7 @@ Fill it with the following lines:
 ` dim bear as iOSLibSKNode = me.scene.ChildNode("bear")`  
 ` if bear <> nil then // We don't need this check, we know we created a bear, but let's be a good programmer!`  
 `   dim touch as ioslibSKtouch = ioslibSKtouch.MakeFromPtr (touchset.AllObjects.PtrAtIndex(0))`  
-`   // There may be more than one touch event, but we talk the first.`  
+`   // There may be more than one touch event, but we take the first.`  
 `   dim location as NSPoint = touch.LocationInNode (WalkScene) // Where did the touch appear on the scene?`  
 `   dim bearvelocity as double = ImageView1.Width / 3 // Lets say out bear needs 3 secs to cross the screen`  
 `   dim movedifference as nspoint = location.VectorSubtract (bear.Position)`  
