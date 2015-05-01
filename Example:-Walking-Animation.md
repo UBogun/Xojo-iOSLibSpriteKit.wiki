@@ -30,7 +30,8 @@ Now create a new View method _CreateWalkScene_ and fill it with the following:
 `    WalkScene = new iOSLibSKSceneWithInterface (SpriteKitView) // Create a new scene` 
 `    WalkScene.name = "BearAnimation" // and give it a name` 
 ` `      
-`   Dim bear as new iOSLibSKSpriteNode ("bear1") // create a spritenode with the first bear image`  
+`   Dim bear as new iOSLibSKSpriteNode ("bear1")`  
+`   // create a spritenode with the first bear image`  
 `   bear.Position = NSPoint (SpriteKitView.Width/2, SpriteKitView.Height / 2) // position it in the center`  
 `   bear.Name = "bear" // give the sprite a name so we can find it later`  
 ` `     
@@ -38,13 +39,13 @@ Now create a new View method _CreateWalkScene_ and fill it with the following:
 `   // make sure nothing gets resized unproportionally`   
 `   WalkScene.AddChild bear // and now let the bear appear on stage!`  
 ` `     
-`   SpriteKitView.PresentScene WalkScene // now that we know it exists, show the scene`  
+`   SpriteKitView.PresentScene WalkScene // and show the scene`  
   
 At this point just a static sprite would appear. So let's add another method, call it "WalkingBear" and fill it with these lines:  
   
-`     dim bear as iOSLibSKNode = WalkScene.ChildNode("bear") // retrieve our sprite`  
-`   dim myanimation as  iOSLibSKAction = iOSLibSKAction.AnimateWithTextures _` 
-`   (iOSLibSKTexture.TextureArray ("bear1", "bear2", "bear3", "bear4", "bear5", "bear6", "bear7", "bear8"), 0.1)` 
+`   dim bear as iOSLibSKNode = WalkScene.ChildNode("bear") // retrieve our sprite`  
+`   dim myanimation as  iOSLibSKAction = iOSLibSKAction.AnimateWithTextures _`  
+`   (iOSLibSKTexture.TextureArray ("bear1", "bear2", "bear3", "bear4", "bear5", "bear6", "bear7", "bear8"), 0.1)`  
 `   // install a texture animation which lets the image cycle through the textures, pausing 0.1 secs between each.`  
 `   bear.RunActionWithKey iOSLibSKAction.RepeatAction (myanimation), "WalkingBear"`   
 `   // run it and give it a name so we can find it later`  
@@ -65,21 +66,21 @@ Fill it with the following lines:
 `   dim movedifference as nspoint = location.VectorSubtract (bear.Position)`  
 `   // Create a vector relative to our current position`  
 `   dim distance as double = movedifference.Magnitude // And calculate its magnitude`  
-`   dim duration as double = distance / bearvelocity // and how long it takes to go there.` 
+`   dim duration as double = distance / bearvelocity // and how long it takes to go there.`  
 `   dim direction as double = if (movedifference.x < 0, 1, -1) // Which direction should the bear head to?`  
 `   Bear.XScale = abs (bear.XScale) * direction // mirror it accordingly`  
 ` `     
-`   if bear.ActionForKey ("BearMoving") <> nil then bear.RemoveActionForKey("BearMoving")` 
+`   if bear.ActionForKey ("BearMoving") <> nil then bear.RemoveActionForKey("BearMoving")`  
 `   // If the bear was already moving, stop it!`      
-`   if bear.ActionForKey ("WalkingBear") = NIL then WalkingBear` 
-`   // If the bear had reached a point and paused, we removed the animation. So let's create a new one.` 
+`   if bear.ActionForKey ("WalkingBear") = NIL then WalkingBear`  
+`   // If the bear had reached a point and paused, we removed the animation. So let's create a new one.`  
 `   dim moveaction as iOSLibSKAction = iOSLibSKAction.MoveTo (location, duration)`   
 `   // Make the bear move to the new location with the correct speed.`      
 `   dim block as new iOSBlock (AddressOf moveended)// Will define this in a minute!`  
 `   dim doneaction as iOSLibSKAction = iOSLibSKAction.RunBlock (block) // Create an action that calls this block`  
 `   dim moveactionWithdone as iOSLibSKAction = iOSLibSKAction.Sequence (moveaction, doneaction) // Chain them`  
 `   bear.RunActionWithKey (moveactionWithdone, "BearMoving") // and call them`  
-` end if` 
+` end if`  
   
 What about the block? There is no "stopanmimations" animation, so we have to create one ourselves. That's the last thing to do:  
   
