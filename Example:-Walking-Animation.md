@@ -30,12 +30,12 @@ Now create a new View method _CreateWalkScene_ and fill it with the following:
 `    WalkScene = new iOSLibSKSceneWithInterface (SpriteKitView) // Create a new scene` 
 `    WalkScene.name = "BearAnimation" // and give it a name` 
 ` `      
-`   Dim bear as new iOSLibSKSpriteNode ("bear1") // create a spritenode with the first bear image` 
-`   bear.Position = NSPoint (SpriteKitView.Width/2, SpriteKitView.Height / 2) // position it in the center` 
-`   bear.Name = "bear" // give the sprite a name so we can find it later` 
+`   Dim bear as new iOSLibSKSpriteNode ("bear1") // create a spritenode with the first bear image`  
+`   bear.Position = NSPoint (SpriteKitView.Width/2, SpriteKitView.Height / 2) // position it in the center`  
+`   bear.Name = "bear" // give the sprite a name so we can find it later`  
 ` `     
-`   WalkScene.ScaleMode = iOSLibSKScene.SKSceneScaleMode.FillProportional `  
-`   // make sure nothing gets resized unproportionally`  
+`   WalkScene.ScaleMode = iOSLibSKScene.SKSceneScaleMode.FillProportional `   
+`   // make sure nothing gets resized unproportionally`   
 `   WalkScene.AddChild bear // and now let the bear appear on stage!`  
 ` `     
 `   SpriteKitView.PresentScene WalkScene // now that we know it exists, show the scene`  
