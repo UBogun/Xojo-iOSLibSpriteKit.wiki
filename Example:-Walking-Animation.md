@@ -4,7 +4,7 @@ In many cases you will want your sprites to show some kind of running, walking, 
   
 It's easy to create such an animation!  
   
-I am sorry I could not include the image files, but the license does not allow me to. Please head to this brilliant tutorial at [raywenderlich.com](http://www.raywenderlich.com/89222/sprite-kit-animations-texture-atlases-swift) and download the _bearimages.art_ zip file. You could also hop by at [Game Art Guppy](http://www.gameartguppy.com), create a free account there and download the images directly from the creator, but I cannot find the file there currently. Anyway, it's a nice place to get some starter images for your game experiments.  
+I am sorry I could not include the image files, but the license does not allow me to. Please head to this brilliant tutorial at [raywenderlich.com](http://www.raywenderlich.com/89222/sprite-kit-animations-texture-atlases-swift) and download the _bearimages.art_ zip file. You could also hop by at [Game Art Guppy](http://www.gameartguppy.com), create a free account there and download the images directly from the creator, but I cannot find the file there currently. Anyway, it's a nice place to get some starter images for your game experiments. And this short tutorial is a translation of the Swift tutorial into Xojo.    
   
 Now open the folder BearImages.atlas you find there and, if you want to use the images on an iPhone screen too, remove the "~ipad" string from their names. Else they will not show up on an iPhone view.  
   
