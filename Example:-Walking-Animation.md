@@ -48,7 +48,7 @@ At this point just a static sprite would appear. So let's add another method, ca
 `   (iOSLibSKTexture.TextureArray ("bear1", "bear2", "bear3", "bear4", "bear5", "bear6", "bear7", "bear8"), 0.1)`  
 `   // install a texture animation which lets the image cycle through the textures, pausing 0.1 secs between each.`  
 `   bear.RunActionWithKey iOSLibSKAction.RepeatAction (myanimation), "WalkingBear"`   
-`   // run it and give it a name so we can find it later`  
+`   // put it in an endless repeat, run it and give it a name so we can find it later`  
   
 Naming the scene isn't necessary for our simple project, but in case you want to extend it with more scenes you can check wich scene is currently running by addressing the SpriteKitView.scene.name property.  
 If you try your project at this stage, a bear walking endlessly while sitting on the center of the screen would appear. So let's add a touch handler too.  
