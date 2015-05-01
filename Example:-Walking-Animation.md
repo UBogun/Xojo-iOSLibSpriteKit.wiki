@@ -27,7 +27,7 @@ You can even leave out the condition so a new scene with the new dimensions of a
   
 Now create a new View method _CreateWalkScene_ and fill it with the following:  
 
-`    Dim WalkScene as new iOSLibSKSceneWithInterface (SpriteKitView) // Create a new scene` 
+`    Dim WalkScene as new iOSLibSKSceneWithInterface (SpriteKitView) // Create a new scene`  
 `    WalkScene.name = "BearAnimation" // and give it a name` 
 ` `      
 `   Dim bear as new iOSLibSKSpriteNode ("bear1")`  
