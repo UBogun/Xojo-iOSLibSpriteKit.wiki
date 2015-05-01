@@ -1,6 +1,6 @@
 **Inherits from [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject)**  
 **Memory leak check: not yet done**  
-**Status: Incomplete**, many constructors missing.
+**Status: Complete**, but PreloadAtlases event handler missing and Preload methods untested.
 
 This is an implementation of SKTextureAtlas, a SpriteKit class that is used for handling collections of SKTextures for faster processing. Whenever you use textures that are always used together, you should put them in an Atlas.  
 You can create an Atlas file in XCode and load it directly (**untested!**) or create one from images or textures in code.  
