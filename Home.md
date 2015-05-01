@@ -19,6 +19,7 @@ Click on the headline. Here you find some basic information if you're new to Spr
 * [iOSLibSKShapeNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKShapeNode): A node subclass used to draw geometrical shapes and paths.  
 * [iOSLibSKSpriteNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKSpriteNode): A SKNode subclass which is used to draw textures and colored frames on screen.  
 * [iOSLibSKTexture](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKTexture): Implementation of SKTexture, a class used to prepare image files for faster handling.  
+* [iOSLibSKTouch](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKTouch): An iOSLibTouch subclass which converts a touch location to a node's coordinate system.  
 * [iOSLibSKView](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKView): An implementation of SKView, the class to view SpriteKit content in.  
 * [iOSLibSKVideoNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKVideoNode): Another node subclass for displaying AV content.
   
