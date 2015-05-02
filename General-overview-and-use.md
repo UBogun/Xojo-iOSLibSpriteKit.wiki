@@ -21,3 +21,4 @@ Please do not be irritated by lousy framerates you will find in Apple's iOS Simu
   
 ##Examples  
 * [Walking Animation](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/Example:-Walking-Animation) Make a bear walk by animating its textures and position.  
+* [Space Shooter](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/Example:-Space-Shooter): A description of the included demo.
