@@ -17,6 +17,7 @@ Click on the headline. Here you find some basic information if you're new to Spr
 * [iOSLibSKPhysicsContact](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKPhysicsContact): Implementation of SKPhysicsContact, more or less a data structure defining values of a contact between two SKPhysicsBodies.  
 * [iOSLibSKPhysicsJoint](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKPhysicsJoint): Base class for connecting two PhysicsBodies.  
 * [iOSLibSKPhysicsJointFixed](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKPhysicsJointFixed): PhysicsJoint subclass for connecting two PhysicsBodies with a fixed joint. 
+* [iOSLibSKPhysicsJointLimit](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKPhysicsJointLimit): PhysicsJoint subclass for connecting two bodies with a rope-like connection.  
 * [iOSLibSKPhysicsWorld](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKPhysicsWorld): Implementation of SKPhysicsWorld that defines basic properties for physics simulation.  
 * [iOSLibSKShapeNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKShapeNode): A node subclass used to draw geometrical shapes and paths.  
 * [iOSLibSKSpriteNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKSpriteNode): A SKNode subclass which is used to draw textures and colored frames on screen.  
