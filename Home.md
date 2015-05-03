@@ -1,7 +1,8 @@
 Welcome to the Xojo-iOSLib SpriteKit wiki!
 
 iOSLibSpriteKit is an extension for iOSLib, the Xojo declare library for extended iOS features and classes. 
-You have to install iOSLib too if you want to use iOSLibSpriteKit but you can use iOSLib without the SpriteKit extension. To use, just copy both project folders into your project.
+You have to install iOSLib too if you want to use iOSLibSpriteKit but you can use iOSLib without the SpriteKit extension. To use, just copy both project folders into your project.  
+EDIT: _This seemed to render SpriteKitView useless, so iOSLib is currently included to avoid such problems._  
 
 # Contents
 ## [General overview and use](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/General-overview-and-use)  
