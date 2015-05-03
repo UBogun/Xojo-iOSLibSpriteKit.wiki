@@ -9,6 +9,7 @@ EDIT: _This seemed to render SpriteKitView useless, so iOSLib is currently inclu
 Click on the headline. Here you find some basic information if you're new to SpriteKit.
 ## Classes  
 * [iOSLibSKAction](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKAction): Implementation of SKAction, action objects you attach to nodes that perform actions on them.  
+* [iOSLibSKConstraint](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKConstraint): SKConstraints can be attached to a SKNode and behave very much like constraints used from iOS controls. They are processed during a SKScene update phase.
 * [iOSLibSKCropNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKCropNode): Implementation of SKCropNode, a SKNode subclass to mask node's content.
 * [iOSLibSKSCene](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKSCene): A iOSLibSKNode subclass that is the base node attached to a iOSLibSKView in order to show content.  
 * [iOSLibSKEffectNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKEffectNode): A node that allows you to attach a CIFilter object to its visual representation.  
