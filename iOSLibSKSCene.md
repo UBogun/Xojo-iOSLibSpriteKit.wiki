@@ -13,7 +13,7 @@ There is also a _iOSLibSKSCeneWithInterface_ subclass that is meant for use in a
 ##Properties
 **Anchorpoint** as NSPoint: The lower left corner that is visible at the lower left corner of the SKView the scene is running in. Together with _Size_ Anchorpoint defines the portion of the SKScene that is currently visible.  
   
-**BackgroundColor** As iOSLibColor: What the name says.  
+**BackgroundColor** As iOSLibColor: What the name says. You can cast a Xojo color on it too but must convert the result from iOSLibColor via _BackgroundColor.toColor_.   
   
 **Delegate_** As iOSLibDelegate: You will usually not have to worry about this property (that's why it's private) because on Scene creation a delegate is attached automatically to the Scene.  
   
