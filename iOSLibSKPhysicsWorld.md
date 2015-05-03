@@ -1,6 +1,6 @@
 **Inherits from [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject)**  
 **Memory leak check: not yet done**  
-**Status: half done.** Joints properties, enumerate and sample field methods not yet implemented.  
+**Status: almost done.** samplefield methods not yet implemented because there are no fields yet.  
 
 This is an implementation of SKPhysicsWorld, which you can see as the PhysicsBody of a Scene in relation to a node – it defines the variables of the world the PhysicsBodies react to. 
   
@@ -27,6 +27,11 @@ _Every iOSLibSKScene creates a PhysicsWorld by default, so there is no construct
 
 **RemoveJoint** (Joint As iOSLibSKPhysicsJoint): Removes the PhysicsJoint from the world.  
   
+**RunBlockOnBodiesAlongRay** (startPoint as NSPoint, endPoint as NSPoint, Block As iOSBlock): Instead of calling the _BodiesAlongRay_ Method, evaluating its result and performing some processing on its contents, you can automate this function and have a custom block perform on the contents via system. I have provided two currently useless templates for you which you can subclass or modify for your needs: _RunBlockRayTemplate64Bit_ and _RunBlockRayTemplate32Bit_. Please take care to set up both.  
+  
+**RunBlockOnBodiesAtPoint** (aPoint as NSPoint, block as iosblock): Same as above, only for all bodies found to contain aPoint in screen coordinates. Here you need only one block whose template is the same for the next class too: _RunBlockPointRectTemplate_.  
+  
+**RunBlockOnBodiesInRect** (aRect as NSRect, block as iosblock): Same as above, only for all PhysicsBodies in a rectangle on the screen.
 
   
  
