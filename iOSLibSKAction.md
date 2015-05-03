@@ -1,6 +1,6 @@
 **Inherits from [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject)**  
 **Memory leak check: not yet done**  
-**Status: Fairly complete**, ReachtoNode methods missing because there is no SKJointNode yet.
+**Status: complete**
 
 This is an implementation of SKAction, the iOS native class for actions attached to s SKSpriteNode.  
 As the name suggests, this is where the action goes, on the GPU, and highly customizable.
@@ -64,6 +64,12 @@ _Please note this method takes a target, so it does not perform necessarily on t
 **PlaySound** (SoundName As CFStringRef, _opt._ WaitForCompletion As Boolean = False): Plays a sound from a soundfile you copied or dragged into your project. _Needs the soundfilename with extension!_ Non-Reversible of course.    
 If _WaitForCompletion_ is true, the action completes after playing the sound. This is important if you call it with a Block, an event or as part of a Sequence.    
   
+**ReachToNodeWithDuration** (TargetNode as ioslibsknode, RootNode As iosLibskNode, Duration As Double): Creates an action that rotates a series of nodes connected with iOSLibSKPhysicsJoints between the node the action is cast upon and _RootNode_ so that the current node is closer to  _TargetNode_. Non-Reversible. Not for iOS 7.  
+  
+**ReachToNodeWithVelocity** (TargetNode as ioslibsknode, RootNode As iosLibskNode, Velocity As Double): The same as above, only this time using a maximum speed at which the node should travel. Non-Reversible. Not for iOS 7.
+ 
+**ReachToPoint** (aPoint as NSPoint, RootNode As iosLibskNode, Velocity As Double): The same as above, but this time addressing a Point in screen corrdintaes instead of a TargetNode. Non-Reversible. Not for iOS 7.  
+
 **RemoveFromParent**(): Immediately removes the node from its parent. Non-Reversible. 
   
 **RepeatAction** (action as ioslibskaction, _opt._ count as uinteger = 0): Repeats an action _Count_ times. If _Count_ is 0, repeats it forever.  
@@ -132,4 +138,3 @@ If you define _Duration_, the block is repeated as long as the action performs.
   
 **TimingMode** As iOSLibSKActionTimingMode: Lets you chose between Linear, EaseIn, EaseOut and EaseInEasOut modes.  
   
-
