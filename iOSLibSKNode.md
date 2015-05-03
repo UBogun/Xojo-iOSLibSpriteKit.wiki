@@ -1,6 +1,6 @@
 **Inherits from [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder)**  
 **Memory leak check: not yet done**  
-**Status: Fairly complete**, only _Constraints_ methods missing because there is no iOSLibSKConstraints class yet.
+**Status: complete**
 
 This is an implementation of SKNode, the iOS native class for SpriteKit content.  
 In a SpriteKit app, basically everything shown in a SKView is a node, beginning with the scene itself. Although SKNode carries a lot of properties and methods itself, you will mostly not instantiate one on its own but use one of the many subclasses.  
@@ -36,6 +36,8 @@ You will most likely want to address a SKNode by its name property. Please refer
   
 **Position** As NSPoint: The position of the node in its parent coordinates.  
   
+**ReachConstraints** As iOSLibArray: An array of iOSLibSKReachConstraints attached to this node. See _AddReachConstraint_ and _RemoveReachConstraint_ methods. _Not available in iOS 7!_  
+  
 **Scene** As iOSLibSKScene (read-only): If the node is attached to a scene, you can find out about it here.  
   
 **Speed** As Double: A speed modifier determining the speed of node actions with relation to its parent. A value of 2 makes the actions run twice as fast.  
@@ -58,6 +60,8 @@ You will most likely want to address a SKNode by its name property. Please refer
 **AddChild** (Child As IosLibSKNode): Adds a child node to the node.  
   
 **AddConstraint** (Constraint As iOSLibSKConstraint): Adds a SKConstraint to the _Constraints_ property.  
+  
+**AddReachConstraint** (Constraint As iOSLibSKReachConstraint): Adds a SKReachConstraint to the _ReachConstraints_ property.  
   
 **ChildNode** (Name As CFStringRef) As iOSLibSKNode: If the node has a child with _Name_ attached to it, ou can find it here. Returns the last added node if more than one with _Name_ are registered.  
   
@@ -86,6 +90,10 @@ You will most likely want to address a SKNode by its name property. Please refer
 **RemoveAllChildren**(): Removes all the children the node carries.  
   
 **RemoveChildrenInArray** (Array As iOSLibArray Of iOSLibSKNode): Removes all the children in the array from the node.  
+  
+**RemoveConstraint** (Index As UInteger): Removes the constraint at index from the _Constraints_ property.  
+  
+**RemoveReachConstraint** (Index As UInteger): Removes the reachconstraint at index from the _ReachConstraints_ property.  
   
 **RemoveFromParent**(): Removes the node from its parent's child hierarchy.  
   
