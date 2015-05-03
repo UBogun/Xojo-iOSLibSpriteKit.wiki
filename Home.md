@@ -18,8 +18,8 @@ Click on the headline. Here you find some basic information if you're new to Spr
 * [iOSLibSKPhysicsJoint](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKPhysicsJoint): Base class for connecting two PhysicsBodies.  
 * [iOSLibSKPhysicsJointFixed](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKPhysicsJointFixed): PhysicsJoint subclass for connecting two PhysicsBodies with a fixed joint. 
 * [iOSLibSKPhysicsJointLimit](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKPhysicsJointLimit): PhysicsJoint subclass for connecting two bodies with a rope-like connection.  
-* [iOSLibSKPhysicsJointPin](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKPhysicsJointPin): PhysicsJoint subclass for connecting to PhysicsBodies with a pin-like connection, allowing them to rotate around the pin.  
-* [iOSLibSKPhysicsJointSliding](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKPhysicsJointSliding): PhysicsJoint subclass that allows you to connet two bodies with a sliding joint, a connection point that can slide along an axis.  
+* [iOSLibSKPhysicsJointPin](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKPhysicsJointPin): PhysicsJoint subclass for connecting two PhysicsBodies with a pin-like connection, allowing them to rotate around the pin.  
+* [iOSLibSKPhysicsJointSliding](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKPhysicsJointSliding): PhysicsJoint subclass that allows you to connect two bodies with a sliding joint, a connection point that can slide along an axis.  
 * [iOSLibSKPhysicsJointSpring](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKPhysicsJointSpring): PhysicsJoint subclass for connecting two PhysicsBodies with a spring.
 * [iOSLibSKPhysicsWorld](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKPhysicsWorld): Implementation of SKPhysicsWorld that defines basic properties for physics simulation.  
 * [iOSLibSKRange](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKRange): A helper class for iOSLibSKConstraints.  
