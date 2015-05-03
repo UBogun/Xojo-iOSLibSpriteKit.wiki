@@ -2,7 +2,7 @@
 **Memory leak check: not yet done**  
 **Status: complete**
 
-This is an implementation of SKAction, the iOS native class for actions attached to s SKSpriteNode.  
+This is an implementation of SKAction, the iOS native class for actions attached to a SKSpriteNode.  
 As the name suggests, this is where the action goes, on the GPU, and highly customizable.
 In general, you do not have to use SKAction objects and can program your sprite animations during one of the several Scene events by hand. SKactions, on the other hand, can free you from timer handling and can be very comfortable, because you can save them on a node and call them later again by their name.
 
