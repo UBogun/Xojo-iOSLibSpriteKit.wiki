@@ -18,6 +18,8 @@ You will most likely want to address a SKNode by its name property. Please refer
   
 **Children** As iOSlibArray (read-only): An array of all the subnodes of this node.  
   
+**Constraints** As iOSLibArray: An array of iOSLibSKConstraints attached to this node. See _AddConstraint_ and _RemoveConstraint_ methods. _Not available in iOS 7!_ 
+
 **ExecutesActions** As Boolean (read-only): True if the node is currently performing any actions.
 
 **Frame** As NSRect (read-only): The frame of the node's content in the parent's coordinates without the subnodes' frames.
@@ -54,6 +56,8 @@ You will most likely want to address a SKNode by its name property. Please refer
 **ActionForKey** (Key As CFStringRef) As iOSLibSKAction: If an action by the name of key was sent to this node with a _RunActionWithKey_ method call, you can retrieve it here.  
   
 **AddChild** (Child As IosLibSKNode): Adds a child node to the node.  
+  
+**AddConstraint** (Constraint As iOSLibSKConstraint): Adds a SKConstraint to the _Constraints_ property.  
   
 **ChildNode** (Name As CFStringRef) As iOSLibSKNode: If the node has a child with _Name_ attached to it, ou can find it here. Returns the last added node if more than one with _Name_ are registered.  
   
