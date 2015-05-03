@@ -15,8 +15,18 @@ _Every iOSLibSKScene creates a PhysicsWorld by default, so there is no construct
 **Speed** As Double: The rate at which the simulation excecutes. Default is 1.0.  
   
 ## Methods  
+**AddJoint** (Joint As iOSLibSKPhysicsJoint): Adds a PhysicsJoint to the world. In order to be effective, joints must be added to the world.  
+  
 **BodyAlongRay** (startPoint as NSPoint, endPoint as NSPoint) As iOSLibSKPhysicsBody: Gives you the first PhysicsBody that touches a virtual line between both points (in screen coordinates). Does not necessarily have to be the closest body to _startPoint._   
   
 **BodyAtPoint** (aPoint As NSPoint): Gives you the first PhysicsBody that contains _aPoint_ (in screen coordinates).    
   
-**BodyInRect** (aRect As NSRect): Gives you the first PhysicsBody that intersects _aRect_ (in screen coordinates).    
+**BodyInRect** (aRect As NSRect): Gives you the first PhysicsBody that intersects _aRect_ (in screen coordinates).   
+  
+**RemoveAllJoints** (): Removes all PhysicsJoints from the world.  
+
+**RemoveJoint** (Joint As iOSLibSKPhysicsJoint): Removes the PhysicsJoint from the world.  
+  
+
+  
+ 
