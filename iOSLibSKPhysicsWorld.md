@@ -1,6 +1,6 @@
 **Inherits from [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject)**  
 **Memory leak check: not yet done**  
-**Status: almost done.** samplefield methods not yet implemented because there are no fields yet.  
+**Status: complete** 
 
 This is an implementation of SKPhysicsWorld, which you can see as the PhysicsBody of a Scene in relation to a node – it defines the variables of the world the PhysicsBodies react to. 
   
