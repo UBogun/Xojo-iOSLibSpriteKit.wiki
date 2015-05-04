@@ -33,5 +33,7 @@ _Every iOSLibSKScene creates a PhysicsWorld by default, so there is no construct
   
 **RunBlockOnBodiesInRect** (aRect as NSRect, block as iosblock): Same as above, only for all PhysicsBodies in a rectangle on the screen.
 
+**SampleFields** (Position As Vector_Float3) As Vector_Float3: Samples all of the field nodes in the scene and returns the summation of their forces at that point. It is a bit confusing here is a 3 float vector being used for a position – its z value is ignored just like in the return value. Therefore there's a conversion property here too:
   
+**Samplefields** (Position As NSPoint) As iOSLibCGVector: Exactly like above.
  
