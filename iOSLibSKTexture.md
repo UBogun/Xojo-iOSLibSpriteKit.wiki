@@ -31,10 +31,12 @@ _In my experiments this method crashes on iOS Simulator._
 **TextureByApplyingCIFilter** (Filter as iOSLibCIFilter) As iOSLibSKTexture: Creates a new texture from the current by applying a CIFilter to it.  
   
 ##Shared Methods
-**TextureArray** (ParamArray ImageNames() As Text) As iOSLibMutableArray: Creates an array of textures from comma-separated Imagenames.  
+**NoiseTexture** (Smoothness as Double, Size as NSSize, _opt._ grayscale as boolean = false) As iOSLibSKTexture: Creates a new texture by generating noise data. _Smoothness_ must be between 0.0 and 1.0, _Size_ is the resulting size of the texture. If _GrayScale_ is True, creates a grayscale noise texture.  
   
 **PreloadTextures** (textures as ioslibarray): Textures are initialized lazily: The first time they are really being used. If you want to preload them, use this method on an array of them.  
 _In my experiments this method crashes on iOS Simulator._
+  
+**TextureArray** (ParamArray ImageNames() As Text) As iOSLibMutableArray: Creates an array of textures from comma-separated Imagenames.  
   
 ##Event
 **TextureLoaded**(): An event being fired after a _Preload_ method completed.
