@@ -35,7 +35,7 @@ Click on the headline. Here you find some basic information if you're new to Spr
 * [iOSLibSKVideoNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKVideoNode): Another node subclass for displaying AV content.
   
 ## Controls  
-* [iOSLibSKViewer](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKViewer): A Xojo iOSUserControl that creates a iOSLibSKView and a communication interface with the iOSLibSKSceneWithInterface subclass you attach to it and that offers conversion and convenience methods so you can use Xojo data types throughout you project.  
+* [iOSLibSKViewer](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKViewer): A Xojo iOSUserControl that creates a iOSLibSKView and a communication interface with the iOSLibSKSceneWithInterface subclass you attach to it and that offers conversion and convenience methods so you can use Xojo data types throughout your project.  
       
 ## Disclaimer
 This software is delivered AS IS. You are free to use it in your project, modify it according to your needs and you are very welcome to share your contributions too.
