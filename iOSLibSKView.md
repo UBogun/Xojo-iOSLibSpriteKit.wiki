@@ -46,7 +46,7 @@ Once you have a SKView, you can attach a Scene to it and get your game running.
   
 **ConvertPointToScene** (APoint as NSPoint) As NSPoint: Converts a point from view coordinates to scene coordinates.  
   
-**PresentScene** (AScene As iOSLibSKSCene): Presents the scene in the view.
+**PresentScene** (AScene As iOSLibSKSCene, _opt._ Transition As iOSLibSKTransition): Presents the scene in the view with the chosen transition if any.  
   
 **TextureFromNode** (ANode as iOSLibSKNode) As iOSLIbSKTexture: Returns a Texture object from a rendered Node. Thos does not have to appear in the current scene.  
 **TextureFromNode** (ANode as iOSLibSKNode, Crop as NSRect) As iOSLIbSKTexture: Returns a Texture object from a rendered Node, taking into account only the rectangle you pass which defines coordinates in the node. This node does not have to appear in the current scene.
