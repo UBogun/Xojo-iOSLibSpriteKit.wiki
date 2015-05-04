@@ -28,6 +28,8 @@ _You can only request mipmaps if both of the texture's dimensions are a power of
 **Preload**(): Textures are initialized lazily: The first time they are really being used. If you want to preload them, use this method. Fires a _TextureLoaded_ event on completion.  
 _In my experiments this method crashes on iOS Simulator._
   
+**TextureByApplyingCIFilter** (Filter as iOSLibCIFilter) As iOSLibSKTexture: Creates a new texture from the current by applying a CIFilter to it.  
+  
 ##Shared Methods
 **PreloadTextures** (textures as ioslibarray): Textures are initialized lazily: The first time they are really being used. If you want to preload them, use this method on an array of them.  
 _In my experiments this method crashes on iOS Simulator._
