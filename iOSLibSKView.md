@@ -1,6 +1,6 @@
 **Inherits from [iOSLibView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibView)**  
 **Memory leak check: not yet done**  
-**Status: Fairly complete, only PresentScene:Transition is missing because there is no iOSLibSKTransition class yet.**
+**Status: complete**
 
 This is an implementation of SKView, the iOS native class for displaying SpriteKit content.  
 You have in general two ways of implementing an iOSLibSKView:  
