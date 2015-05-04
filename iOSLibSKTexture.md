@@ -31,7 +31,7 @@ _In my experiments this method crashes on iOS Simulator._
 **TextureByApplyingCIFilter** (Filter as iOSLibCIFilter) As iOSLibSKTexture: Creates a new texture from the current by applying a CIFilter to it.  
   
 ##Shared Methods
-**TextureArray** (ParamArray ImageNames() As Text) As iOSLibMutableArray: Creates an array of texture from comma-separated Imagenames.  
+**TextureArray** (ParamArray ImageNames() As Text) As iOSLibMutableArray: Creates an array of textures from comma-separated Imagenames.  
   
 **PreloadTextures** (textures as ioslibarray): Textures are initialized lazily: The first time they are really being used. If you want to preload them, use this method on an array of them.  
 _In my experiments this method crashes on iOS Simulator._
