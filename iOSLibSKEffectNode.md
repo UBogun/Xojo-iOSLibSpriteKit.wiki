@@ -17,3 +17,5 @@ If you need special effects on a node, SKEffectNode is what you are looking for.
 **Filter As iOSLibCIFilter**: Attach a CIFIlter here to make it process the node's content.  
   
 **Rasterize** As Boolean: If your node does not change its look often, it may be a way to increase the performance of your game by setting this property to true. The current look will then be cached and the node will not be rendered on each screen update. Will increase memory consumption of course and is not guaranteed to boost game performance. Default False.  
+  
+**Shader** As iOSLibSKShader: A custom shader you can attach to your Sprite.
