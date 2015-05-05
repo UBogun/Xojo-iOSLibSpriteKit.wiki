@@ -55,5 +55,7 @@ _Again, there is no single constructor available for this SpriteKit class to avo
 **Strength** As Single: The strength of the field's force.  
   
 **Texture** As iOSLibSKTexture: A normal texture that specifies the velocities in a VelocityFieldNode.
-
+  
+## Shared Properties
+**ClassAvailable** As Boolean (read-only): Use this value to determine if your app runs on iOS 8 minimum.
   
