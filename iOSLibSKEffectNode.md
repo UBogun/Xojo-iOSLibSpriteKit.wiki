@@ -1,6 +1,6 @@
 **Inherits from [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode)**  
 **Memory leak check: not yet done**  
-**Status: fairly complete**, Shader missing because there is no SKShader class yet.    
+**Status: complete**    
 
 If you need special effects on a node, SKEffectNode is what you are looking for. An effectnode renders the node and its children before they get drawn to the screen and can attach an iOSLibCIFilter to this.   
 
