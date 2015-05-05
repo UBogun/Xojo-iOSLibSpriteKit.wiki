@@ -9,7 +9,7 @@ A SKEmitternode behaves very much like an iOSCAEmitter layer, which means it let
 **Constructor** (): Creates a new, empty iosLibSKEmitterNode.
   
 ##Properties  
-_Most of the Particle properties come in two or three different tastes: The value itself as a double, a Double Range property which optiionally adds a random variation the the value (with a value between ± 0.5 * Range added) and in some cases a Speed property which gives a increase/decrease factor to the value over time. Please refer to [Apple Dev Docs](https://developer.apple.com/library/mac/documentation/SpriteKit/Reference/SKEmitterNode_Ref/) for a more in-depth discussion and `ParticleAlpha` where the differences are explained more verbose._  
+_Most of the Particle properties come in two or three different tastes: The value itself as a double, a Double Range property which optiionally adds a random variation to the value (with a value between ± 0.5 * Range added) and in some cases a Speed property which gives a increase/decrease factor to the value over time. Please refer to [Apple Dev Docs](https://developer.apple.com/library/mac/documentation/SpriteKit/Reference/SKEmitterNode_Ref/) for a more in-depth discussion and `ParticleAlpha` where the differences are explained more verbose._  
   
 **EmissionAngle** As Double: The angle the node emits its particle in radians.  
   
