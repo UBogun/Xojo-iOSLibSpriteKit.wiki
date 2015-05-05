@@ -1,6 +1,6 @@
 **Inherits from [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode)**  
 **Memory leak check: not yet done**  
-**Status: fairly complete**
+**Status: fairly complete**, sequence properties not yet implemented. Have to understand SKKeyframeSequence first …
 
 A SKEmitternode behaves very much like an iOSCAEmitter layer, which means it lets you create a multitude of visual animated objects in a SKView/SKViewer. While the emitted particles are basically SpriteNodes, they do not carry a SKPhysicsBody (thus won't be able to register contacts and collisions) and, while they can carry a SKAction object, are usually animated without one and a much more lightweight in terms of processing power consumption.  
 **Please note that a new Emitternode starts with a _ParticleBirthRate_ of 0.0 so you won't see anything until you change this value.**  
@@ -53,10 +53,53 @@ _Most of the Particle properties come in two or three different tastes: The valu
   
 **ParticlePositionRange** As CGVector: Random variation to the Position with the vector carrying the x and y variation.  
 _Example:_ Say you want to create a background of falling snowflakes. After assigning texture and other properties, set the _ParticlePosition_ like  
-`myEmitterNode.ParticlePosition = NSPoint (mySKViewer.Width/2, mySKviewer.height`
+`myEmitterNode.ParticlePosition = NSPoint (mySKViewer.Width/2, mySKviewer.height)`
 This way the Emitternode starts creation in the middle of the top row of the view. Add  
 `myEmitterNode.ParticlePositionRange = CGVector (myskViewer.Width, 0)`
 which makes the creation point take a random x position across the whole width of the view but keeps its y position constantly on top.  
+  
+**ParticleRotation** As Double: Initial rotation factor in radians.  
+  
+**ParticleRotationRange** As Double: Rotation variation range.  
+  
+**ParticleRotationSpeed** As Double: Rotation variation change over time.  
+
+**ParticleScale** As Double: Initial scale factor. 
+  
+**ParticleScaleRange** As Double: Variation Range.  
+  
+**ParticleScaleSpeed** As Double: Change over time.  
+  
+**ParticleSize** As NSSize: Initial scale factor. Default is a zero size (or the size of the _ParticleTexture_ property). If you want to to create simple rectangular colored sprites, change this value.  
+  
+**ParticleSpeed** As Double: Initial speed of new particles in points per second.  
+  
+**ParticleSpeedRange** As Double: Random variation range.  
+  
+**ParticleToEmit** As UInteger: If you want to create a certain number of Particles, change this value. Its default of 0.0 means particles are created endlessly.  
+  
+**ParticleZPosition** As Double: Average starting screen depth of a particle.  
+  
+**ParticleZPositionRange** As Double: Random variation range.  
+  
+**ParticleZPositionSpeed** As Double: Change over time.  
+  
+**Shader** As iOSLibSKShader: A custom shader you can attach to the particles.  
+  
+**TargetNode** As iOSLibSKNode: When you define a targetnode, the Emitternode redirects its _ParticlePosition_ to the position of this node.  
+  
+**XAcceleration** As Double: An acceleration value that is useful for simulating wind, gravity and other effects.  
+  
+**YAcceleration** As Double: An acceleration value that is useful for simulating wind, gravity and other effects.  
+
+## Methods
+**AdvanceSimulationTime** (Seconds As Double): Advances the simulation time. If you have an Emitternode that creates a background or rain, snow, … effect, it would usually need time to feel the screen if it emits from one position. With his method you can advance the simulation to start with a filled screen.  
+  
+**ResetSimulation**(): Resets the emitter and its particles.  
+
+
+ 
+
 
 
   
