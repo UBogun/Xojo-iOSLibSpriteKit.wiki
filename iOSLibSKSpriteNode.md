@@ -1,6 +1,6 @@
 **Inherits from [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode)**  
 **Memory leak check: not yet done**  
-**Status: fairly complete**, Shader missing because there is no SKShader class yet.    
+**Status: complete**    
 
 So this is what the whole framework is about! A SKSpriteNode is, as you will have guessed, the node subclass you use for displaying sprites. A sprite in this case can be a textured image, a colored square, or a textured image blended with a color.  
 
@@ -12,10 +12,6 @@ So this is what the whole framework is about! A SKSpriteNode is, as you will hav
 **Constructor** (Texture As iOSLibSKTexture, _opt._ aColor As iOSLibColor, _opt._ Size As NSSize): Creates a sprite from a SKTexture object.  If you define Size, it is resized to that size and if you define aColor, the color will be blended to the sprite texture according to the _ColorBlendFactor_ value.  
   
 **Constructor** (Texture As iOSLibSKTexture, _opt._ Size As NSSize): Creates a sprite from a SKTexture object.  If you define Size, it is resized to that size.  
-  
-  
-
-  
 
 ##Properties  
 **Anchorpoint** as NSPoint: The point in the sprite's coordinate system (between 0;0 and 1;1) that defines "it's" point with respect to its position. Usually in the center (0.5; 0.5)  
@@ -31,6 +27,8 @@ So this is what the whole framework is about! A SKSpriteNode is, as you will hav
 **LightingBitMask** As UInt32: Like the PhysicsBody bitmasks, this value is used by lighting objects to see if the sprite reacts on its light by checking this value against the light's bitmask setting.  
   
 **NormalTexture** As iOSLibSKTexture: With a NormalTexture, you can add perspective to your sprite by 3D lighting. Please refer to [Apple Dev Docs](https://developer.apple.com/library/ios/documentation/SpriteKit/Reference/SKTexture_Ref/index.html#//apple_ref/doc/uid/TP40013027-CH1-SW28) on how to create one.  
+  
+**Shader** As iOSLibSKShader: Here you can attach a custom shader to your Sprite.  
   
 **ShadowCastBitMask** As UInt32: Another BitMask determining if the sprite casts a shadow.  
   
