@@ -27,5 +27,39 @@ _Most of the Particle properties come in two or three different tastes: The valu
   
 **ParticleBirthRate** As Double: Determines the emitted particles/second. Default 0.0.  
   
+**ParticleBlendMode** As SKBlendMode: Gives you options on how the particles are blended into the screen.  
+  
+**ParticleColor** As iOSLibColor: If ParticleColorBlendFactor > 0.0, this color is blended accordingly to this factor (between 0.0 and 1.0) to he texture.  
+  
+**ParticleColorAlphaRange** As Double: Variation Range for _ParticleColor_'s alpha value.  
+  
+**ParticleColorAlphaSpeed** As Double: Change over time for this value.  
+  
+**ParticleColorBlendFactor** As Double: See _ParticleColor_.  
+  
+**ParticleColorBlendFactorRange** As Double: Variation Range.  
+  
+**ParticleColorBlendFactorSpeed** As Double: Change over time.  
+  
+**ParticleColorRedRange/BlueRange/GreenRange** As Double: Variation ranges to _ParticleColor_’s respective color properties.  
+  
+**ParticleColorRedSpeed/BlueSpeed/GreenSpeed** As Double: Property changes over time to _ParticleColor_’s respective color properties.  
+  
+**ParticleLifetime** As Double: Lifetime of a particle in seconds.  
+  
+**ParticleLifetimeRange** As Double: Random variation range to it.  
+  
+**ParticlePosition** As NSPoint: Starting points for the particles. This property can be also made dynamic by defining a _TargetNode._  
+  
+**ParticlePositionRange** As CGVector: Random variation to the Position with the vector carrying the x and y variation.  
+_Example:_ Say you want to create a background of falling snowflakes. After assigning texture and other properties, set the _ParticlePosition_ like  
+`myEmitterNode.ParticlePosition = NSPoint (mySKViewer.Width/2, mySKviewer.height`
+This way the Emitternode starts creation in the middle of the top row of the view. Add  
+`myEmitterNode.ParticlePositionRange = CGVector (myskViewer.Width, 0)`
+which makes the creation point take a random x position across the whole width of the view but keeps its y position constantly on top.  
 
 
+  
+
+
+  
