@@ -3,7 +3,7 @@
 **Status: complete**
 
 This is an implementation of SKMutableTexture, a SpriteKit subclass of SKTexture with, like the name suggests, mutable = changeable content.  
-**Please not that in contrast to iOSLibSKTexture this class is not available on iOS 7!**
+**Please note that in contrast to iOSLibSKTexture this class is not available on iOS 7!**
 
 ## Constructors
 **Constructor** (aSize as NSSize): Creates a new empty texture with a certain size.  
