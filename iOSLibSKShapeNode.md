@@ -1,6 +1,6 @@
 **Inherits from [iOSLibSKNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKNode)**  
 **Memory leak check: not yet done**  
-**Status: fairly complete**, StrokeShader missing because there is no SKShader class yet.    
+**Status: complete**
 
 A SKShapeNode is a node subclass used for drawing geometric shapes.  
 
@@ -39,7 +39,9 @@ _There is no single constructur for this class. Too many similar parameters woul
 **BlendMode** As SKBlendMode: Lets you determine the way your node is drawn on screen. Refer to [Apple Documentaton: Blend modes](https://developer.apple.com/library/ios/documentation/SpriteKit/Reference/SKNode_Ref/index.html#//apple_ref/c/econst/SKBlendModeAlpha) for the meaning of these values. Default is Alpha.  
   
 **FillColor** As iOSLibColor: The Color that the shape is filled with. Default ClearColor.
- 
+  
+**FillShader** As iOSLibSKShader: An optional shader to influence the color of the shape's content.  
+  
 **FillTexture** As iOSLibSKTexture: If you set this property, the shape will be filled with the texture and its _FillColor_ property is ignored.   
   
 **GlowWidth** As Double: A Glow that emits from the shape's line. Default 0.0.  
@@ -57,6 +59,8 @@ _There is no single constructur for this class. Too many similar parameters woul
 **Path** As iOSLibSGPath: The path of the shapenode, defined in the node's coordinate space.  
   
 **StrokeColor** As iOSLibColor: What the name suggests.  
+  
+**StrokeShader** As iOSLibSKShader: An optional shader to influence the color of the stroke.  
   
 **StrokeTexture** As iOLibSKTexture: An optional texture that will be drawn on the lines instead of the _StrokeColor_.  
   
