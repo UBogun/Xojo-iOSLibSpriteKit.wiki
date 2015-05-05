@@ -31,6 +31,7 @@ Click on the headline. Here you find some basic information if you're new to Spr
 * [iOSLibSKTexture](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKTexture): Implementation of SKTexture, a class used to prepare image files for faster handling.  
 * [iOSLibSKTextureAtlas](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKTextureAtlas): A class for handling collections of SKTextures beloinging to the same class of sprite.  
 * [iOSLibSKTouch](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKTouch): An iOSLibTouch subclass which converts a touch location to a node's coordinate system.  
+* [iOSLibSKUniform](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki/iOSLibSKUniform): A data wrapper class used by SKShaders.  
 * [iOSLibSKView](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKView): An implementation of SKView, the class to view SpriteKit content in.  
 * [iOSLibSKVideoNode](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKVideoNode): Another node subclass for displaying AV content.
   
