@@ -5,7 +5,7 @@ You have to install iOSLib too if you want to use iOSLibSpriteKit but you can us
 EDIT: _This seemed to render SpriteKitView useless, so iOSLib is currently included to avoid such problems._  
 
 # Contents  
-## [General overview and use](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/General-overview-and-use)  
+##[General overview and use](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/General-overview-and-use)  
 
 Click on the headline. Here you find some basic information if you're new to SpriteKit.  
   
