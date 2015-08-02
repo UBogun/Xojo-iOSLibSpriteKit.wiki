@@ -6,8 +6,7 @@ EDIT: _This seemed to render SpriteKitView useless, so iOSLib is currently inclu
 
 # Contents  
 ##[General overview and use](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/General-overview-and-use)  
-
-Click on the headline. Here you find some basic information if you're new to SpriteKit.  
+Click on the headline. Here you find some basic information if you're new to SpriteKit.    
   
 ## Classes  
 * [AppleSKAction](https://github.com/UBogun/Xojo-iOSLibWithSpriteKit/wiki/iOSLibSKAction): Implementation of SKAction, action objects you attach to nodes that perform actions on them.  
